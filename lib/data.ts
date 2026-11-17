@@ -48,8 +48,8 @@ export const links = [
     hash: "#contact",
   },
   {
-    name: "Learn",
-    hash: "/learn",
+    name: "Blog",
+    hash: "/blog",
   },
 ] as const;
 

@@ -151,7 +151,7 @@ I help businesses eliminate repetitive manual work by building intelligent autom
 
 **Tagline:** Full-Stack Developer & automation engineer building intelligent systems that remove repetitive manual work.
 
-**Quick Links:** Home (`/`), Automation (`/automation`), Projects (`/project`), Learn (`/learn`)
+**Quick Links:** Home (`/`), Automation (`/automation`), Projects (`/project`), Blog (`/blog`)
 
 **Contact:**
 - Email: sabbirchowdhury40854@gmail.com

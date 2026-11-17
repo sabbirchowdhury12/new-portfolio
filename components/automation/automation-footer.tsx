@@ -5,7 +5,7 @@ const navLinks = [
   { label: "Home", href: "/" },
   { label: "Automation", href: "/automation" },
   { label: "Projects", href: "/project" },
-  { label: "Learn", href: "/learn" },
+  { label: "Blog", href: "/blog" },
 ];
 
 export default function AutomationFooter() {

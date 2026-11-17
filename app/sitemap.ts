@@ -21,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: "https://sabbir-chowdhury.pro.bd/learn",
+      url: "https://sabbir-chowdhury.pro.bd/blog",
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.7,

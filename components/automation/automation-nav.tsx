@@ -8,7 +8,7 @@ import { Menu } from "lucide-react";
 const navLinks = [
   { label: "Home", href: "/" },
   { label: "Projects", href: "/project" },
-  { label: "Learn", href: "/learn" },
+  { label: "Blog", href: "/blog" },
 ];
 
 export default function AutomationNav() {

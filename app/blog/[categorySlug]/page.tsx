@@ -123,7 +123,7 @@ export default function CategoryPage() {
             This category may be private or doesn&apos;t exist.
           </p>
           <Link
-            href="/learn"
+            href="/blog"
             className="text-blue-600 dark:text-blue-400 hover:underline"
           >
             Back to all docs
@@ -147,11 +147,11 @@ export default function CategoryPage() {
       >
         <div className="p-6 pt-16 lg:pt-6">
           <Link
-            href="/learn"
+            href="/blog"
             className="flex items-center gap-2 text-sm font-semibold text-gray-900 dark:text-white mb-6 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
           >
             <FileText className="w-4 h-4" />
-            Learn with Sabbir
+            Blog with Sabbir
           </Link>
 
           <div className="space-y-4">
@@ -164,7 +164,7 @@ export default function CategoryPage() {
                 {category.documents.map((doc) => (
                   <Link
                     key={doc.id}
-                    href={`/learn/${category.slug}/${doc.slug}?cat=${category.slug}`}
+                    href={`/blog/${category.slug}/${doc.slug}?cat=${category.slug}`}
                     onClick={() => setSidebarOpen(false)}
                     className="flex items-center gap-1.5 block px-3 py-2 text-sm text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg transition-colors"
                   >
@@ -192,7 +192,7 @@ export default function CategoryPage() {
       <main className="flex-1 lg:ml-0 min-w-0 p-4 lg:p-12">
         <div className="px-0 lg:px-4 mx-auto max-w-4xl">
           <Link
-            href="/learn"
+            href="/blog"
             className="inline-flex items-center gap-1.5 text-sm text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 mb-6 transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
@@ -217,7 +217,7 @@ export default function CategoryPage() {
               {category.documents.map((doc) => (
                 <Link
                   key={doc.id}
-                  href={`/learn/${category.slug}/${doc.slug}?cat=${category.slug}`}
+                  href={`/blog/${category.slug}/${doc.slug}?cat=${category.slug}`}
                   className="p-6 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 hover:border-blue-400 dark:hover:border-blue-500 transition-colors"
                 >
                   <h2 className="text-lg font-semibold text-gray-900 dark:text-white mb-1 break-words">

@@ -84,10 +84,10 @@ export default function Navigation() {
             Automation
           </Link>
           <Link
-            href="/learn"
+            href="/blog"
             className="bg-white/10 text-white px-4 py-2 rounded-full hover:bg-white/20 transition text-sm border border-white/20"
           >
-            Learn
+            Blog
           </Link>
         </div>
       </nav>

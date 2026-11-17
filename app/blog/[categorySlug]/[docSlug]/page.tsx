@@ -187,12 +187,12 @@ export default function DocsSlugPage() {
       >
         <div className="p-6 pt-16 lg:pt-6">
           <Link
-            href="/learn"
+            href="/blog"
             onClick={() => setSidebarOpen(false)}
             className="flex items-center gap-2 text-sm font-semibold text-gray-900 dark:text-white mb-6 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
           >
             <FileText className="w-4 h-4" />
-            Learn with Sabbir
+            Blog with Sabbir
           </Link>
 
           {isSyncing && categories.length === 0 ? (
@@ -223,7 +223,7 @@ export default function DocsSlugPage() {
                       {category.documents.map((doc) => (
                         <Link
                           key={doc.id}
-                          href={`/learn/${category.slug}/${doc.slug}${
+                          href={`/blog/${category.slug}/${doc.slug}${
                             shareCat ? `?cat=${shareCat}` : ""
                           }`}
                           onClick={() => setSidebarOpen(false)}
@@ -262,7 +262,7 @@ export default function DocsSlugPage() {
           <div className="px-0 lg:px-4 mx-auto max-w-4xl">
             {shareCat && (
               <Link
-                href={`/learn/${shareCat}`}
+                href={`/blog/${shareCat}`}
                 className="inline-flex items-center gap-1.5 text-sm text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 mb-6 transition-colors"
               >
                 <ArrowLeft className="w-4 h-4" />

@@ -12,6 +12,16 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: "/learn",
+        destination: "/blog",
+        permanent: true,
+      },
+      {
+        source: "/learn/:path*",
+        destination: "/blog/:path*",
+        permanent: true,
+      },
+      {
         source: "/:path*",
         has: [
           {
