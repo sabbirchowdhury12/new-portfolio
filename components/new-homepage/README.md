@@ -10,8 +10,7 @@ This folder contains all the modular components for the new homepage design.
 
 - Logo/name on the left
 - Navigation links (About, Skills, Experience, Projects, Contact)
-- Search icon
-- "Blog" CTA button
+- "Blog" and "Learn" CTA buttons
 - Responsive: Desktop menu / Mobile simplified version
 
 ### 2. `hero.tsx`
