@@ -784,8 +784,8 @@ it('API ব্যর্থ হলে error ছোড়ে', async () => {
   {
     id: "day1-setup",
     title: {
-      en: "Day 1 lab · Step 0: Setup",
-      bn: "প্রথম দিনের ল্যাব · ধাপ ০: সেটআপ",
+      en: "Step 0: Setup",
+      bn: "ধাপ ০: সেটআপ",
     },
     content: {
       en: `### Goal
@@ -915,8 +915,8 @@ qa-automation-portfolio/
   {
     id: "day1-tdd",
     title: {
-      en: "Day 1 lab · Part 1: TDD",
-      bn: "প্রথম দিনের ল্যাব · পার্ট ১: TDD",
+      en: "Part 1: TDD",
+      bn: "পার্ট ১: TDD",
     },
     content: {
       en: `### 🔴 Step 1: write the test first (no code yet)
@@ -1086,8 +1086,8 @@ module.exports = { calculateTotal, applyDiscount };
   {
     id: "day1-mocking",
     title: {
-      en: "Day 1 lab · Part 2: Mocking",
-      bn: "প্রথম দিনের ল্যাব · পার্ট ২: Mocking",
+      en: "Part 2: Mocking",
+      bn: "পার্ট ২: Mocking",
     },
     content: {
       en: `We will build a small httpClient and then mock it, so no real internet is needed.
@@ -1279,8 +1279,8 @@ Time:        0.6 s
   {
     id: "day1-challenge-quiz",
     title: {
-      en: "Day 1 lab · Challenges & quiz",
-      bn: "প্রথম দিনের ল্যাব · চ্যালেঞ্জ ও কুইজ",
+      en: "Challenges & quiz",
+      bn: "চ্যালেঞ্জ ও কুইজ",
     },
     content: {
       en: `### Try it yourself (challenges)
@@ -1377,8 +1377,8 @@ Write your answers first, then check below.
   {
     id: "day2-integration",
     title: {
-      en: "Day 2 · Integration testing",
-      bn: "দ্বিতীয় দিন · Integration Testing",
+      en: "Integration testing",
+      bn: "Integration Testing",
     },
     content: {
       en: `### What is integration testing?
@@ -1422,8 +1422,8 @@ You tested cart.js and userService.js separately. An integration test runs the w
   {
     id: "day2-api-basics",
     title: {
-      en: "Day 2 · API basics",
-      bn: "দ্বিতীয় দিন · API-এর মূল ধারণা",
+      en: "API basics",
+      bn: "API-এর মূল ধারণা",
     },
     content: {
       en: `Think of an API as a **restaurant waiter**. You (the client) place an order, the waiter carries it to the kitchen (the server), and comes back with the food plus a short status note.
@@ -1529,8 +1529,8 @@ The data travelling with a request or response, usually JSON:
   {
     id: "day2-playwright-api",
     title: {
-      en: "Day 2 · API testing with Playwright",
-      bn: "দ্বিতীয় দিন · Playwright দিয়ে API Testing",
+      en: "API testing with Playwright",
+      bn: "Playwright দিয়ে API Testing",
     },
     content: {
       en: `Playwright is a Microsoft tool for driving browsers. It also ships with a ready-made **API client** called **request**, so you can test APIs without opening a browser at all.
@@ -1682,8 +1682,8 @@ use: { baseURL: 'https://jsonplaceholder.typicode.com' }
   {
     id: "day2-playwright-setup",
     title: {
-      en: "Day 2 · Playwright setup & structure",
-      bn: "দ্বিতীয় দিন · Playwright সেটআপ ও টেস্টের গঠন",
+      en: "Playwright setup & structure",
+      bn: "Playwright সেটআপ ও টেস্টের গঠন",
     },
     content: {
       en: `One command sets up everything. Read this once, then do it yourself in the lab.
@@ -1793,8 +1793,8 @@ test('হোমপেজের শিরোনাম ঠিক আছে', async
   {
     id: "day2-locators",
     title: {
-      en: "Day 2 · Locators",
-      bn: "দ্বিতীয় দিন · Locator",
+      en: "Locators",
+      bn: "Locator",
     },
     content: {
       en: `A **locator** is simply how Playwright finds an element on a page — a button, an input field, a heading.
@@ -1882,8 +1882,8 @@ await expect(page.getByRole('heading')).toHaveText('Products');
   {
     id: "day2-glossary-recap",
     title: {
-      en: "Day 2 · Glossary & recap",
-      bn: "দ্বিতীয় দিন · শব্দ ও সারাংশ",
+      en: "Glossary & recap",
+      bn: "শব্দ ও সারাংশ",
     },
     content: {
       en: `### The words you now know
@@ -1959,8 +1959,8 @@ await expect(page.getByRole('heading')).toHaveText('Products');
   {
     id: "day2-lab-overview",
     title: {
-      en: "Day 2 lab · Goals & structure",
-      bn: "দ্বিতীয় দিনের ল্যাব · লক্ষ্য ও গঠন",
+      en: "Goals & structure",
+      bn: "লক্ষ্য ও গঠন",
     },
     content: {
       en: `### Goals
@@ -2032,8 +2032,8 @@ qa-automation-portfolio/
   {
     id: "day2-lab-integration",
     title: {
-      en: "Day 2 lab · Part 1: Integration test",
-      bn: "দ্বিতীয় দিনের ল্যাব · পার্ট ১: Integration Test",
+      en: "Part 1: Integration test",
+      bn: "পার্ট ১: Integration Test",
     },
     content: {
       en: `### Part 1: Jest integration test (30 minutes)
@@ -2241,8 +2241,8 @@ Day 1-এর ৭টা আর এখানকার ৩টা মিলিয়
   {
     id: "day2-lab-playwright-setup",
     title: {
-      en: "Day 2 lab · Part 2: Playwright setup",
-      bn: "দ্বিতীয় দিনের ল্যাব · পার্ট ২: Playwright সেটআপ",
+      en: "Part 2: Playwright setup",
+      bn: "পার্ট ২: Playwright সেটআপ",
     },
     content: {
       en: `### Part 2: Playwright setup (15 minutes)
@@ -2330,8 +2330,8 @@ npx playwright test --project=chromium
   {
     id: "day2-lab-api-test",
     title: {
-      en: "Day 2 lab · Part 3: API test",
-      bn: "দ্বিতীয় দিনের ল্যাব · পার্ট ৩: API টেস্ট",
+      en: "Part 3: API test",
+      bn: "পার্ট ৩: API টেস্ট",
     },
     content: {
       en: `### Part 3: API test (45 minutes)
@@ -2493,8 +2493,8 @@ jsonplaceholder ফ্রি সার্ভিস, মাঝে মাঝে �
   {
     id: "day2-lab-ui-test",
     title: {
-      en: "Day 2 lab · Part 4: First UI test",
-      bn: "দ্বিতীয় দিনের ল্যাব · পার্ট ৪: প্রথম UI টেস্ট",
+      en: "Part 4: First UI test",
+      bn: "পার্ট ৪: প্রথম UI টেস্ট",
     },
     content: {
       en: `### Part 4: First UI test (45 minutes)
@@ -2672,8 +2672,8 @@ Running 4 tests using 4 workers
   {
     id: "day2-lab-run-report",
     title: {
-      en: "Day 2 lab · Part 5: Run everything & report",
-      bn: "দ্বিতীয় দিনের ল্যাব · পার্ট ৫: সব চালান ও রিপোর্ট",
+      en: "Part 5: Run everything & report",
+      bn: "পার্ট ৫: সব চালান ও রিপোর্ট",
     },
     content: {
       en: `### Part 5: Run everything together and view the report
@@ -2739,8 +2739,8 @@ UI Mode-এ বাঁদিকে টেস্টের তালিকা, ম�
   {
     id: "day2-lab-challenge-quiz",
     title: {
-      en: "Day 2 lab · Challenges & quiz",
-      bn: "দ্বিতীয় দিনের ল্যাব · চ্যালেঞ্জ ও কুইজ",
+      en: "Challenges & quiz",
+      bn: "চ্যালেঞ্জ ও কুইজ",
     },
     content: {
       en: `### Try it yourself (challenges)
@@ -2865,8 +2865,8 @@ Write your answers first, then check below.
   {
     id: "day3-e2e-design",
     title: {
-      en: "Day 3 · E2E test design",
-      bn: "তৃতীয় দিন · E2E টেস্ট ডিজাইন",
+      en: "E2E test design",
+      bn: "E2E টেস্ট ডিজাইন",
     },
     content: {
       en: `### What is an E2E test?
@@ -2932,8 +2932,8 @@ For each critical journey, test the main success path first. Then add only the f
   {
     id: "day3-forms-validation",
     title: {
-      en: "Day 3 · Forms & validation",
-      bn: "তৃতীয় দিন · ফর্ম ও ভ্যালিডেশন",
+      en: "Forms & validation",
+      bn: "ফর্ম ও ভ্যালিডেশন",
     },
     content: {
       en: `A checkout step usually has a form: name, address, zip code. A form test has two sides: valid data must pass, and invalid data must be rejected with a clear message.
@@ -3037,8 +3037,8 @@ for (const c of invalidCases) {
   {
     id: "day3-fixtures-login",
     title: {
-      en: "Day 3 · Fixtures & reusable login",
-      bn: "তৃতীয় দিন · Fixture ও লগইন পুনরায় ব্যবহার",
+      en: "Fixtures & reusable login",
+      bn: "Fixture ও লগইন পুনরায় ব্যবহার",
     },
     content: {
       en: `**The problem:** copying 10 lines of login code into every test makes the code huge, and every test logs in again from scratch.
@@ -3136,8 +3136,8 @@ async function login(page: Page, user = 'standard_user') {
   {
     id: "day3-debugging",
     title: {
-      en: "Day 3 · Debugging: UI Mode, Trace & flaky tests",
-      bn: "তৃতীয় দিন · Debugging: UI Mode, Trace ও Flaky test",
+      en: "Debugging: UI Mode, Trace & flaky tests",
+      bn: "Debugging: UI Mode, Trace ও Flaky test",
     },
     content: {
       en: `When a car stops, a mechanic checks the dashboard lights first, then opens the engine. The error message is your dashboard.
@@ -3243,8 +3243,8 @@ npx playwright test --debug
   {
     id: "day3-network-mocking",
     title: {
-      en: "Day 3 · Network mocking & slow network",
-      bn: "তৃতীয় দিন · Network Mocking ও Slow Network",
+      en: "Network mocking & slow network",
+      bn: "Network Mocking ও Slow Network",
     },
     content: {
       en: `In a film shoot, they create fake rain in a studio instead of waiting for real rain. You control when and how much. In Jest we mocked code; in Playwright we mock the browser's network calls. The website thinks the real server replied, but the reply came from you.
@@ -3376,8 +3376,8 @@ await page.route('**/api/**', (route) => route.abort());
   {
     id: "day3-accessibility",
     title: {
-      en: "Day 3 · Accessibility testing",
-      bn: "তৃতীয় দিন · Accessibility টেস্টিং",
+      en: "Accessibility testing",
+      bn: "Accessibility টেস্টিং",
     },
     content: {
       en: `A shop has stairs but no ramp — a wheelchair user cannot enter. On a website, can blind or keyboard-only users use it? That is accessibility.
@@ -3467,8 +3467,8 @@ await expect(page.getByPlaceholder('Username')).toBeFocused();
   {
     id: "day3-xss",
     title: {
-      en: "Day 3 · Security edge case: XSS",
-      bn: "তৃতীয় দিন · Security Edge Case: XSS",
+      en: "Security edge case: XSS",
+      bn: "Security Edge Case: XSS",
     },
     content: {
       en: `Imagine a suggestion box in your shop. Someone writes: "As soon as you read this note, open the cash drawer." If you follow the instruction without thinking, trouble follows. XSS is exactly that: an attacker writes a script into an input field, and the website runs it as code instead of treating it as plain text.
@@ -3560,8 +3560,8 @@ test('ইনপুটে স্ক্রিপ্ট দিলে তা চল�
   {
     id: "day3-glossary-recap",
     title: {
-      en: "Day 3 · Glossary & recap",
-      bn: "তৃতীয় দিন · শব্দ ও সারাংশ",
+      en: "Glossary & recap",
+      bn: "শব্দ ও সারাংশ",
     },
     content: {
       en: `### The words you now know
@@ -3643,8 +3643,8 @@ test('ইনপুটে স্ক্রিপ্ট দিলে তা চল�
   {
     id: "day3-lab-overview-setup",
     title: {
-      en: "Day 3 lab · Goals & setup",
-      bn: "তৃতীয় দিনের ল্যাব · লক্ষ্য ও সেটআপ",
+      en: "Goals & setup",
+      bn: "লক্ষ্য ও সেটআপ",
     },
     content: {
       en: `### Goals
@@ -3754,8 +3754,8 @@ use: {
   {
     id: "day3-lab-helper",
     title: {
-      en: "Day 3 lab · Part 1: Reusable helper",
-      bn: "তৃতীয় দিনের ল্যাব · পার্ট ১: Helper ফাইল",
+      en: "Part 1: Reusable helper",
+      bn: "পার্ট ১: Helper ফাইল",
     },
     content: {
       en: `### Part 1: helper file (15 minutes)
@@ -3839,8 +3839,8 @@ export async function goToCheckoutForm(page: Page) {
   {
     id: "day3-lab-checkout",
     title: {
-      en: "Day 3 lab · Part 2: E2E checkout",
-      bn: "তৃতীয় দিনের ল্যাব · পার্ট ২: E2E Checkout",
+      en: "Part 2: E2E checkout",
+      bn: "পার্ট ২: E2E Checkout",
     },
     content: {
       en: `### Part 2: E2E checkout (45 minutes)
@@ -4070,8 +4070,8 @@ Running 5 tests using 5 workers
   {
     id: "day3-lab-network",
     title: {
-      en: "Day 3 lab · Part 3: Network mocking",
-      bn: "তৃতীয় দিনের ল্যাব · পার্ট ৩: Network Mocking",
+      en: "Part 3: Network mocking",
+      bn: "পার্ট ৩: Network Mocking",
     },
     content: {
       en: `### Part 3: network mocking (45 minutes)
@@ -4262,8 +4262,8 @@ npx playwright test network.spec.ts --project=chromium
   {
     id: "day3-lab-a11y-security",
     title: {
-      en: "Day 3 lab · Part 4: Accessibility & XSS",
-      bn: "তৃতীয় দিনের ল্যাব · পার্ট ৪: Accessibility ও XSS",
+      en: "Part 4: Accessibility & XSS",
+      bn: "পার্ট ৪: Accessibility ও XSS",
     },
     content: {
       en: `### Part 4: accessibility and XSS (45 minutes)
@@ -4417,8 +4417,8 @@ npx playwright test a11y-security.spec.ts --project=chromium
   {
     id: "day3-lab-run-all",
     title: {
-      en: "Day 3 lab · Part 5: Run everything",
-      bn: "তৃতীয় দিনের ল্যাব · পার্ট ৫: সব একসাথে চালান",
+      en: "Part 5: Run everything",
+      bn: "পার্ট ৫: সব একসাথে চালান",
     },
     content: {
       en: `### Part 5: run everything together
@@ -4456,8 +4456,8 @@ npx playwright test checkout.spec.ts --project=chromium --repeat-each=5
   {
     id: "day3-lab-trace-debug",
     title: {
-      en: "Day 3 lab · Part 6: Break it & read the Trace",
-      bn: "তৃতীয় দিনের ল্যাব · পার্ট ৬: ভেঙে Trace দেখুন",
+      en: "Part 6: Break it & read the Trace",
+      bn: "পার্ট ৬: ভেঙে Trace দেখুন",
     },
     content: {
       en: `### Part 6: break a test and investigate (30 minutes)
@@ -4543,8 +4543,8 @@ npx playwright test checkout.spec.ts --project=chromium --ui
   {
     id: "day3-lab-challenge-quiz",
     title: {
-      en: "Day 3 lab · Challenges & quiz",
-      bn: "তৃতীয় দিনের ল্যাব · চ্যালেঞ্জ ও কুইজ",
+      en: "Challenges & quiz",
+      bn: "চ্যালেঞ্জ ও কুইজ",
     },
     content: {
       en: `### Try it yourself (challenges)
@@ -4669,8 +4669,8 @@ Write your answers first, then check below.
   {
     id: "day4-pom",
     title: {
-      en: "Day 4 · Page Object Model (POM)",
-      bn: "চতুর্থ দিন · Page Object Model (POM)",
+      en: "Page Object Model (POM)",
+      bn: "Page Object Model (POM)",
     },
     content: {
       en: `### The problem
@@ -4858,8 +4858,8 @@ await expect(page).toHaveURL(/inventory/);
   {
     id: "day4-fixtures-storage",
     title: {
-      en: "Day 4 · Fixtures & storageState",
-      bn: "চতুর্থ দিন · Fixture ও storageState",
+      en: "Fixtures & storageState",
+      bn: "Fixture ও storageState",
     },
     content: {
       en: `### Fixture
@@ -5067,8 +5067,8 @@ setup('লগইন করে সেশন সেভ করুন', async ({ pag
   {
     id: "day4-cicd",
     title: {
-      en: "Day 4 · CI/CD & GitHub Actions",
-      bn: "চতুর্থ দিন · CI/CD ও GitHub Actions",
+      en: "CI/CD & GitHub Actions",
+      bn: "CI/CD ও GitHub Actions",
     },
     content: {
       en: `**Example:** at school the teacher checks every notebook when it is submitted, so mistakes are caught. But what if the teacher is on leave? CI is an automatic teacher that runs the tests every time someone submits code.
@@ -5256,8 +5256,8 @@ workers: process.env.CI ? 1 : undefined,
   {
     id: "day4-ai-testing",
     title: {
-      en: "Day 4 · AI-assisted testing & self-healing",
-      bn: "চতুর্থ দিন · AI-সহায়তায় টেস্টিং ও Self-healing",
+      en: "AI-assisted testing & self-healing",
+      bn: "AI-সহায়তায় টেস্টিং ও Self-healing",
     },
     content: {
       en: `**Example:** AI is a fast but new assistant. It makes a great draft, but it also makes mistakes. The final responsibility is yours, because you know the real business rules.
@@ -5417,8 +5417,8 @@ await expect(page.getByTestId('total')).toHaveText('Total: ' + expectedTotal);
   {
     id: "day4-glossary-recap",
     title: {
-      en: "Day 4 · Glossary & recap",
-      bn: "চতুর্থ দিন · শব্দ ও সারাংশ",
+      en: "Glossary & recap",
+      bn: "শব্দ ও সারাংশ",
     },
     content: {
       en: `| Word | Simple meaning |
@@ -5464,8 +5464,8 @@ await expect(page.getByTestId('total')).toHaveText('Total: ' + expectedTotal);
   {
     id: "day4-lab-repo-gitignore",
     title: {
-      en: "Day 4 lab · Step 0: Check the repo",
-      bn: "চতুর্থ দিনের ল্যাব · ধাপ ০: Git রেপো যাচাই",
+      en: "Step 0: Check the repo",
+      bn: "ধাপ ০: Git রেপো যাচাই",
     },
     content: {
       en: `### Goals
@@ -5605,8 +5605,8 @@ qa-automation-portfolio/
   {
     id: "day4-lab-page-objects",
     title: {
-      en: "Day 4 lab · Part 1: Create page objects",
-      bn: "চতুর্থ দিনের ল্যাব · পার্ট ১: Page Object তৈরি",
+      en: "Part 1: Create page objects",
+      bn: "পার্ট ১: Page Object তৈরি",
     },
     content: {
       en: `Work inside day2-playwright-lab:
@@ -5870,8 +5870,8 @@ export class CheckoutPage {
   {
     id: "day4-lab-fixtures-pom-tests",
     title: {
-      en: "Day 4 lab · Part 2: Fixtures & POM tests",
-      bn: "চতুর্থ দিনের ল্যাব · পার্ট ২: Fixture ও POM টেস্ট",
+      en: "Part 2: Fixtures & POM tests",
+      bn: "পার্ট ২: Fixture ও POM টেস্ট",
     },
     content: {
       en: `### Part 2: fixture (15 minutes)
@@ -6139,8 +6139,8 @@ npx playwright test tests/pom --project=chromium
   {
     id: "day4-lab-storage-state",
     title: {
-      en: "Day 4 lab · Part 4: storageState",
-      bn: "চতুর্থ দিনের ল্যাব · পার্ট ৪: storageState",
+      en: "Part 4: storageState",
+      bn: "পার্ট ৪: storageState",
     },
     content: {
       en: `### Part 4: storageState (30 minutes)
@@ -6352,8 +6352,8 @@ npx playwright test
   {
     id: "day4-lab-github-actions",
     title: {
-      en: "Day 4 lab · Part 5: GitHub Actions CI",
-      bn: "চতুর্থ দিনের ল্যাব · পার্ট ৫: GitHub Actions CI",
+      en: "Part 5: GitHub Actions CI",
+      bn: "পার্ট ৫: GitHub Actions CI",
     },
     content: {
       en: `### Part 5: GitHub Actions (45 minutes)
@@ -6581,8 +6581,8 @@ cd day2-playwright-lab && npm ci && npx playwright install chromium && npx playw
   {
     id: "day4-lab-challenges-quiz",
     title: {
-      en: "Day 4 lab · Challenges & quiz",
-      bn: "চতুর্থ দিনের ল্যাব · চ্যালেঞ্জ ও কুইজ",
+      en: "Challenges & quiz",
+      bn: "চ্যালেঞ্জ ও কুইজ",
     },
     content: {
       en: `### Try it yourself (challenges)
@@ -6678,8 +6678,8 @@ Write your answers first, then check below.
   {
     id: "day4-setup-checklist",
     title: {
-      en: "Day 4 lab · 10-minute setup checklist",
-      bn: "চতুর্থ দিনের ল্যাব · ১০ মিনিটের সেটআপ চেকলিস্ট",
+      en: "10-minute setup checklist",
+      bn: "১০ মিনিটের সেটআপ চেকলিস্ট",
     },
     content: {
       en: `For a new computer or a new project.
@@ -6747,8 +6747,8 @@ Write your answers first, then check below.
   {
     id: "day4-interview-questions",
     title: {
-      en: "Day 4 lab · 15 interview questions",
-      bn: "চতুর্থ দিনের ল্যাব · ১৫টি ইন্টারভিউ প্রশ্ন",
+      en: "15 interview questions",
+      bn: "১৫টি ইন্টারভিউ প্রশ্ন",
     },
     content: {
       en: `Do not memorise the answers word for word. Practise saying them in your own words.

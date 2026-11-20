@@ -19,13 +19,13 @@ const LANGUAGE_STORAGE_KEY = "software-testing-language";
 
 const topicGroups = [
   { label: { en: "Fundamentals", bn: "মূল ধারণা" }, start: 0, end: 9 },
-  { label: { en: "Day 1 · Lab", bn: "প্রথম দিন · ল্যাব" }, start: 10, end: 13 },
-  { label: { en: "Day 2 · Concepts", bn: "দ্বিতীয় দিন · ধারণা" }, start: 14, end: 19 },
-  { label: { en: "Day 2 · Lab", bn: "দ্বিতীয় দিন · ল্যাব" }, start: 20, end: 26 },
-  { label: { en: "Day 3 · Concepts", bn: "তৃতীয় দিন · ধারণা" }, start: 27, end: 34 },
-  { label: { en: "Day 3 · Lab", bn: "তৃতীয় দিন · ল্যাব" }, start: 35, end: 42 },
-  { label: { en: "Day 4 · Concepts", bn: "চতুর্থ দিন · ধারণা" }, start: 43, end: 47 },
-  { label: { en: "Day 4 · Lab", bn: "চতুর্থ দিন · ল্যাব" }, start: 48, end: 55 },
+  { label: { en: "Part 1 · Practice", bn: "পার্ট ১ · অনুশীলন" }, start: 10, end: 13 },
+  { label: { en: "Part 2 · Concepts", bn: "পার্ট ২ · ধারণা" }, start: 14, end: 19 },
+  { label: { en: "Part 2 · Practice", bn: "পার্ট ২ · অনুশীলন" }, start: 20, end: 26 },
+  { label: { en: "Part 3 · Concepts", bn: "পার্ট ৩ · ধারণা" }, start: 27, end: 34 },
+  { label: { en: "Part 3 · Practice", bn: "পার্ট ৩ · অনুশীলন" }, start: 35, end: 42 },
+  { label: { en: "Part 4 · Concepts", bn: "পার্ট ৪ · ধারণা" }, start: 43, end: 47 },
+  { label: { en: "Part 4 · Practice", bn: "পার্ট ৪ · অনুশীলন" }, start: 48, end: 55 },
 ];
 
 function LanguageToggle({
