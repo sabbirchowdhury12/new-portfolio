@@ -101,7 +101,7 @@ export const experiencesData = [
     location: "Govt. Debendro College",
     description: "",
     icon: React.createElement(LuGraduationCap),
-    date: "2019 - Present",
+    date: "2019 - 2025",
   },
 ] as const;
 export const fullStackProjectData = [
@@ -259,32 +259,24 @@ export const generateProjectData = (name: string) => {
 };
 
 export const frontendSkillsData = [
-  "HTML",
-  "CSS",
-  "JavaScript",
-  "TypeScript",
   "React.js",
   "Next.js",
   "Redux",
   "Tailwind CSS",
   "ShadCN",
   "Styled-components",
-  "Framer Motion",
-  "MUI",
+  "Framer-motion",
 ] as const;
 export const backendSkillsData = [
   "Node.js",
   "Express.js",
   "Nest.js",
-  "Prisma",
   "REST API",
+  "Prisma",
   "JWT",
   "Mongoose",
   "MongoDB",
   "PostgreSQL",
-  "Firebase",
-  "Supabase",
-  "GraphQL",
 ] as const;
 export const contactCards = [
   {

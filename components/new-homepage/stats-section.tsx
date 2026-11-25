@@ -41,19 +41,19 @@ export default function StatsSection() {
               }}
             />
             <span
-              style={{ fontFamily: "'Playfair Display', serif" }}
+              style={{ fontFamily: 'Arial, Helvetica, sans-serif' }}
               className="relative text-3xl sm:text-4xl font-bold text-black"
             >
               3+
             </span>
           </div>
           <h3
-            style={{ fontFamily: "'Playfair Display', serif" }}
+            style={{ fontFamily: 'Arial, Helvetica, sans-serif' }}
             className="text-lg sm:text-xl font-semibold text-gray-800 mb-2"
           >
             Years Experience
           </h3>
-          <p className="text-gray-600 text-sm leading-relaxed">
+          <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
             Experience as a Full-Stack Developer and Tech Lead, building
             scalable web applications with modern Frontend and backend
             technologies.
@@ -80,19 +80,19 @@ export default function StatsSection() {
               }}
             />
             <span
-              style={{ fontFamily: "'Playfair Display', serif" }}
+              style={{ fontFamily: 'Arial, Helvetica, sans-serif' }}
               className="relative text-3xl sm:text-4xl font-bold text-black"
             >
               20+
             </span>
           </div>
           <h3
-            style={{ fontFamily: "'Playfair Display', serif" }}
+            style={{ fontFamily: 'Arial, Helvetica, sans-serif' }}
             className="text-lg sm:text-xl font-semibold text-gray-800 mb-2"
           >
             Client&apos;s Projects
           </h3>
-          <p className=" text-gray-600 text-sm leading-relaxed">
+          <p className=" text-gray-600 text-sm sm:text-base leading-relaxed">
             Successfully delivered responsive websites, SaaS platforms,
             automation systems, AI-powered posture analysis tools, dashboards,
             and visual editors for clients and startups.
@@ -119,19 +119,19 @@ export default function StatsSection() {
               }}
             />
             <span
-              style={{ fontFamily: "'Playfair Display', serif" }}
+              style={{ fontFamily: 'Arial, Helvetica, sans-serif' }}
               className="relative text-3xl sm:text-4xl font-bold text-black"
             >
               24/7
             </span>
           </div>
           <h3
-            style={{ fontFamily: "'Playfair Display', serif" }}
+            style={{ fontFamily: 'Arial, Helvetica, sans-serif' }}
             className="text-lg sm:text-xl font-semibold text-gray-800 mb-2"
           >
             Hours Available
           </h3>
-          <p className="text-gray-600 text-sm leading-relaxed">
+          <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
             Manikganj, Dhaka
             <br />
             Bangladesh

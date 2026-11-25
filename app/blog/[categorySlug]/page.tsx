@@ -116,7 +116,7 @@ export default function CategoryPage() {
       <div className="flex items-center justify-center min-h-screen bg-gray-50 dark:bg-gray-950">
         <div className="text-center">
           <FileText className="w-16 h-16 mx-auto mb-4 opacity-30" />
-          <h1 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
+          <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white mb-2">
             Category not found
           </h1>
           <p className="text-gray-600 dark:text-gray-400 mb-6">
@@ -148,7 +148,7 @@ export default function CategoryPage() {
         <div className="p-6 pt-16 lg:pt-6">
           <Link
             href="/blog"
-            className="flex items-center gap-2 text-sm font-semibold text-gray-900 dark:text-white mb-6 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+            className="flex items-center gap-2 text-sm sm:text-base font-semibold text-gray-900 dark:text-white mb-6 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
           >
             <FileText className="w-4 h-4" />
             Blog with Sabbir
@@ -156,7 +156,7 @@ export default function CategoryPage() {
 
           <div className="space-y-4">
             <div>
-              <div className="flex items-center gap-2 px-3 py-2 text-sm font-medium text-left text-gray-900 dark:text-white">
+              <div className="flex items-center gap-2 px-3 py-2 text-sm sm:text-base font-medium text-left text-gray-900 dark:text-white">
                 <ChevronDown className="w-4 h-4 shrink-0" />
                 {category.name}
               </div>
@@ -166,13 +166,13 @@ export default function CategoryPage() {
                     key={doc.id}
                     href={`/blog/${category.slug}/${doc.slug}?cat=${category.slug}`}
                     onClick={() => setSidebarOpen(false)}
-                    className="flex items-center gap-1.5 block px-3 py-2 text-sm text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg transition-colors"
+                    className="flex items-center gap-1.5 block px-3 py-2 text-sm sm:text-base text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg transition-colors"
                   >
                     <span className="break-words">{doc.title}</span>
                   </Link>
                 ))}
                 {category.documents.length === 0 && (
-                  <p className="px-3 py-2 text-sm text-gray-500">
+                  <p className="px-3 py-2 text-sm sm:text-base text-gray-500">
                     No public documents yet
                   </p>
                 )}
@@ -193,18 +193,18 @@ export default function CategoryPage() {
         <div className="px-0 lg:px-4 mx-auto max-w-4xl">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-1.5 text-sm text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 mb-6 transition-colors"
+            className="inline-flex items-center gap-1.5 text-sm sm:text-base text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 mb-6 transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
             All docs
           </Link>
 
           <div className="mb-8">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 text-sm font-medium mb-4">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 text-sm sm:text-base font-medium mb-4">
               {category.documents.length}{" "}
               {category.documents.length === 1 ? "document" : "documents"}
             </div>
-            <h1 className="text-2xl lg:text-4xl font-bold text-gray-900 dark:text-white mb-2 break-words">
+            <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 dark:text-white mb-2 break-words">
               {category.name}
             </h1>
             <p className="text-gray-600 dark:text-gray-400">
@@ -220,10 +220,10 @@ export default function CategoryPage() {
                   href={`/blog/${category.slug}/${doc.slug}?cat=${category.slug}`}
                   className="p-6 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 hover:border-blue-400 dark:hover:border-blue-500 transition-colors"
                 >
-                  <h2 className="text-lg font-semibold text-gray-900 dark:text-white mb-1 break-words">
+                  <h2 className="text-lg sm:text-xl font-semibold text-gray-900 dark:text-white mb-1 break-words">
                     {doc.title}
                   </h2>
-                  <span className="text-sm text-blue-600 dark:text-blue-400">
+                  <span className="text-sm sm:text-base text-blue-600 dark:text-blue-400">
                     Read document →
                   </span>
                 </Link>
@@ -241,7 +241,7 @@ export default function CategoryPage() {
           <div className="mt-12 p-8 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900">
             <div className="flex items-center gap-3 mb-2">
               <Mail className="w-5 h-5 text-blue-600 dark:text-blue-400" />
-              <h2 className="text-xl font-semibold text-gray-900 dark:text-white">
+              <h2 className="text-xl sm:text-2xl font-semibold text-gray-900 dark:text-white">
                 Stay updated
               </h2>
             </div>
@@ -251,7 +251,7 @@ export default function CategoryPage() {
             </p>
 
             {subscribed ? (
-              <div className="flex items-center gap-2 px-4 py-3 rounded-lg bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-sm">
+              <div className="flex items-center gap-2 px-4 py-3 rounded-lg bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-sm sm:text-base">
                 <Check className="w-4 h-4" />
                 You&apos;re subscribed! Watch your inbox for updates.
               </div>
@@ -266,12 +266,12 @@ export default function CategoryPage() {
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Enter your email"
                   required
-                  className="flex-1 px-4 py-2.5 rounded-lg border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:border-blue-500 transition placeholder:text-gray-400"
+                  className="flex-1 px-4 py-2.5 rounded-lg border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-white text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:border-blue-500 transition placeholder:text-gray-400"
                 />
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="px-6 py-2.5 rounded-lg bg-blue-600 text-white text-sm font-medium hover:bg-blue-700 transition disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="px-6 py-2.5 rounded-lg bg-blue-600 text-white text-sm sm:text-base font-medium hover:bg-blue-700 transition disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {submitting ? (
                     <Loader2 className="w-4 h-4 animate-spin mx-auto" />

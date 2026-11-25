@@ -189,26 +189,26 @@ export default function DocsSlugPage() {
           <Link
             href="/blog"
             onClick={() => setSidebarOpen(false)}
-            className="flex items-center gap-2 text-sm font-semibold text-gray-900 dark:text-white mb-6 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+            className="flex items-center gap-2 text-sm sm:text-base font-semibold text-gray-900 dark:text-white mb-6 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
           >
             <FileText className="w-4 h-4" />
             Blog with Sabbir
           </Link>
 
           {isSyncing && categories.length === 0 ? (
-            <div className="flex items-center gap-2 text-sm text-gray-500">
+            <div className="flex items-center gap-2 text-sm sm:text-base text-gray-500">
               <Loader2 className="w-4 h-4 animate-spin" />
               Loading...
             </div>
           ) : visibleCategories.length === 0 ? (
-            <p className="text-sm text-gray-500">No documents available</p>
+            <p className="text-sm sm:text-base text-gray-500">No documents available</p>
           ) : (
             <div className="space-y-4">
               {visibleCategories.map((category) => (
                 <div key={category.id}>
                   <button
                     onClick={() => toggleCategory(category.id)}
-                    className="flex items-center gap-2 w-full px-3 py-2 text-sm font-medium text-left text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg transition-colors"
+                    className="flex items-center gap-2 w-full px-3 py-2 text-sm sm:text-base font-medium text-left text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg transition-colors"
                   >
                     {expandedCategories.has(category.id) ? (
                       <ChevronDown className="w-4 h-4" />
@@ -263,7 +263,7 @@ export default function DocsSlugPage() {
             {shareCat && (
               <Link
                 href={`/blog/${shareCat}`}
-                className="inline-flex items-center gap-1.5 text-sm text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 mb-6 transition-colors"
+                className="inline-flex items-center gap-1.5 text-sm sm:text-base text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 mb-6 transition-colors"
               >
                 <ArrowLeft className="w-4 h-4" />
                 {document.category?.name || shareCat}
@@ -271,7 +271,7 @@ export default function DocsSlugPage() {
             )}
             <div className="mb-8 pb-8 border-b border-gray-200 dark:border-gray-800">
               <div className="flex items-center justify-between gap-4 mb-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 text-sm font-medium">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 text-sm sm:text-base font-medium">
                   {document.category?.name}
                 </div>
                 {availableLangs.length > 1 && (
@@ -299,7 +299,7 @@ export default function DocsSlugPage() {
                   </div>
                 )}
               </div>
-              <h1 className="text-2xl lg:text-4xl font-bold text-gray-900 dark:text-white break-words">
+              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 dark:text-white break-words">
                 {displayTitle}
               </h1>
             </div>
@@ -313,7 +313,7 @@ export default function DocsSlugPage() {
           <div className="flex items-center justify-center h-64 text-gray-500">
             <div className="text-center">
               <FileText className="w-16 h-16 mx-auto mb-4 opacity-30" />
-              <p className="text-lg">Select a document from the sidebar</p>
+              <p className="text-lg sm:text-xl">Select a document from the sidebar</p>
             </div>
           </div>
         )}

@@ -254,14 +254,14 @@ function ProjectCard({
       </div>
 
       <div className="p-6 flex flex-col flex-1">
-        <span className="inline-block self-start px-3 py-1 rounded-full bg-[#BE5F47]/10 text-[#BE5F47] text-xs font-semibold uppercase tracking-wider mb-3">
+        <span className="inline-block self-start px-3 py-1 rounded-full bg-[#BE5F47]/10 text-[#BE5F47] text-xs sm:text-sm font-semibold uppercase tracking-wider mb-3">
           {project.badge}
         </span>
 
-        <h3 className="text-xl sm:text-2xl font-['Playfair_Display'] text-gray-900 mb-2">
+        <h3 className="text-xl sm:text-2xl font-sans text-gray-900 mb-2">
           {project.title}
         </h3>
-        <p className="text-gray-600 text-sm leading-relaxed mb-4">
+        <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-4">
           {project.hook}
         </p>
 
@@ -269,13 +269,13 @@ function ProjectCard({
           {project.tools.slice(0, 3).map((tool) => (
             <span
               key={tool}
-              className="px-3 py-1 rounded-full bg-[#FFE8DC] text-[#BE5F47] text-xs font-medium"
+              className="px-3 py-1 rounded-full bg-[#FFE8DC] text-[#BE5F47] text-xs sm:text-sm font-medium"
             >
               {tool}
             </span>
           ))}
           {project.tools.length > 3 && (
-            <span className="text-xs text-gray-400">
+            <span className="text-xs sm:text-sm text-gray-400">
               +{project.tools.length - 3} more
             </span>
           )}
@@ -284,7 +284,7 @@ function ProjectCard({
         <button
           type="button"
           onClick={() => onView(project)}
-          className="mt-auto inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-xl text-white text-sm font-semibold transition hover:opacity-90"
+          className="mt-auto inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-xl text-white text-sm sm:text-base font-semibold transition hover:opacity-90"
           style={{
             background:
               "linear-gradient(134.19deg, #BE5F47 27.13%, #D29D73 73.56%)",
@@ -341,10 +341,10 @@ function DetailsModal({
         {/* Sticky Header */}
         <div className="sticky top-0 z-20 bg-white/95 backdrop-blur-sm border-b border-gray-100 flex items-center justify-between gap-4 px-6 sm:px-8 py-4">
           <div className="min-w-0">
-            <span className="inline-block px-3 py-1 rounded-full bg-[#BE5F47]/10 text-[#BE5F47] text-xs font-semibold uppercase tracking-wider mb-1.5">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#BE5F47]/10 text-[#BE5F47] text-xs sm:text-sm font-semibold uppercase tracking-wider mb-1.5">
               {project.badge}
             </span>
-            <h3 className="text-lg sm:text-2xl font-['Playfair_Display'] text-gray-900 truncate">
+            <h3 className="text-lg sm:text-2xl font-sans text-gray-900 truncate">
               {project.title}
             </h3>
           </div>
@@ -376,14 +376,14 @@ function DetailsModal({
               {project.problemSolution}
             </p>
 
-            <h4 className="text-sm font-semibold uppercase tracking-wider text-gray-500 mb-3">
+            <h4 className="text-sm sm:text-base font-semibold uppercase tracking-wider text-gray-500 mb-3">
               {project.stepsTitle}
             </h4>
             <ul className="space-y-2.5 mb-6">
               {project.steps.map((step, i) => (
                 <li
                   key={i}
-                  className="flex items-start gap-3 text-sm text-gray-700"
+                  className="flex items-start gap-3 text-sm sm:text-base text-gray-700"
                 >
                   <span className="mt-0.5 w-8 h-8 shrink-0 rounded-lg bg-[#FFE8DC] flex items-center justify-center">
                     <step.icon className="w-4 h-4 text-[#BE5F47]" />
@@ -394,13 +394,13 @@ function DetailsModal({
             </ul>
 
             <div className="flex flex-wrap items-center gap-2 mb-6">
-              <span className="text-xs font-medium text-[#BE5F47] uppercase tracking-wider mr-1">
+              <span className="text-xs sm:text-sm font-medium text-[#BE5F47] uppercase tracking-wider mr-1">
                 Tech Stack:
               </span>
               {project.tools.map((tool) => (
                 <span
                   key={tool}
-                  className="px-3 py-1 rounded-full bg-[#FFE8DC] text-[#BE5F47] text-xs font-medium"
+                  className="px-3 py-1 rounded-full bg-[#FFE8DC] text-[#BE5F47] text-xs sm:text-sm font-medium"
                 >
                   {tool}
                 </span>
@@ -408,7 +408,7 @@ function DetailsModal({
             </div>
 
             {project.audience && (
-              <p className="text-sm text-gray-500 mb-6">
+              <p className="text-sm sm:text-base text-gray-500 mb-6">
                 <span className="font-semibold text-gray-700">
                   Who it&apos;s for:{" "}
                 </span>
@@ -420,7 +420,7 @@ function DetailsModal({
               <div className="w-9 h-9 shrink-0 rounded-xl bg-[#BE5F47] flex items-center justify-center mt-0.5">
                 <TrendingUp className="w-5 h-5 text-white" />
               </div>
-              <p className="text-sm text-gray-700 leading-relaxed">
+              <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                 <span className="font-semibold text-gray-900">Impact: </span>
                 {project.impact}
               </p>
@@ -453,10 +453,10 @@ export default function AutomationProjectsSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14"
         >
-          <p className="text-white/80 uppercase tracking-wider text-sm mb-2">
+          <p className="text-white/80 uppercase tracking-wider text-sm sm:text-base mb-2">
             PROJECTS
           </p>
-          <h2 className="text-4xl sm:text-5xl font-['Playfair_Display'] text-white mb-4">
+          <h2 className="text-4xl sm:text-5xl font-sans text-white mb-4">
             Featured <span className="text-white/80">Projects</span>
           </h2>
         </motion.div>

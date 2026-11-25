@@ -20,10 +20,10 @@ export default function ContactSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
         {/* Header */}
         <div className="text-center mb-12">
-          <p className="text-[#BE5F47] uppercase tracking-wider text-sm mb-2">
+          <p className="text-[#BE5F47] uppercase tracking-wider text-sm sm:text-base mb-2">
             CONTACT
           </p>
-          <h2 className="text-4xl sm:text-5xl font-['Playfair_Display'] text-gray-900 mb-4">
+          <h2 className="text-4xl sm:text-5xl font-sans text-gray-900 mb-4">
             Get In <span className="text-[#BE5F47]">Touch</span>
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
@@ -50,10 +50,10 @@ export default function ContactSection() {
                   <info.icon className="w-6 h-6 text-[#BE5F47]" />
                 </div>
                 <div>
-                  <p className="text-xs text-gray-500 uppercase tracking-wider">
+                  <p className="text-xs sm:text-sm text-gray-500 uppercase tracking-wider">
                     {info.label}
                   </p>
-                  <p className="text-sm font-medium text-gray-900">
+                  <p className="text-sm sm:text-base font-medium text-gray-900">
                     {info.value}
                   </p>
                 </div>
@@ -68,10 +68,10 @@ export default function ContactSection() {
                   "linear-gradient(134.19deg, #BE5F47 27.13%, #D29D73 73.56%)",
               }}
             >
-              <h3 className="text-xl font-['Playfair_Display'] mb-2">
+              <h3 className="text-xl sm:text-2xl font-sans mb-2">
                 Let&apos;s Work Together
               </h3>
-              <p className="text-white/80 text-sm leading-relaxed">
+              <p className="text-white/80 text-sm sm:text-base leading-relaxed">
                 I&apos;m always open to discussing new projects, creative ideas,
                 or opportunities to be part of your vision.
               </p>
@@ -104,7 +104,7 @@ export default function ContactSection() {
           >
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                <label className="block text-sm sm:text-base font-medium text-gray-700 mb-1.5">
                   Your Name
                 </label>
                 <input
@@ -112,11 +112,11 @@ export default function ContactSection() {
                   name="senderName"
                   placeholder="John Doe"
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#BE5F47]/30 focus:border-[#BE5F47] transition placeholder:text-gray-400"
+                  className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 text-gray-900 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-[#BE5F47]/30 focus:border-[#BE5F47] transition placeholder:text-gray-400"
                 />
               </div>
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1.5">
+                <label className="block text-sm sm:text-base font-medium text-gray-700 mb-1.5">
                   Your Email
                 </label>
                 <input
@@ -124,25 +124,25 @@ export default function ContactSection() {
                   name="senderEmail"
                   placeholder="john@example.com"
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#BE5F47]/30 focus:border-[#BE5F47] transition placeholder:text-gray-400"
+                  className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 text-gray-900 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-[#BE5F47]/30 focus:border-[#BE5F47] transition placeholder:text-gray-400"
                 />
               </div>
             </div>
 
             <div className="mb-4">
-              <label className="block text-sm font-medium text-gray-700 mb-1.5">
+              <label className="block text-sm sm:text-base font-medium text-gray-700 mb-1.5">
                 Subject
               </label>
               <input
                 type="text"
                 name="subject"
                 placeholder="Project Collaboration"
-                className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#BE5F47]/30 focus:border-[#BE5F47] transition placeholder:text-gray-400"
+                className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 text-gray-900 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-[#BE5F47]/30 focus:border-[#BE5F47] transition placeholder:text-gray-400"
               />
             </div>
 
             <div className="mb-6">
-              <label className="block text-sm font-medium text-gray-700 mb-1.5">
+              <label className="block text-sm sm:text-base font-medium text-gray-700 mb-1.5">
                 Your Message
               </label>
               <textarea
@@ -150,14 +150,14 @@ export default function ContactSection() {
                 placeholder="Tell me about your project..."
                 required
                 rows={5}
-                className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#BE5F47]/30 focus:border-[#BE5F47] transition placeholder:text-gray-400 resize-none"
+                className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 text-gray-900 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-[#BE5F47]/30 focus:border-[#BE5F47] transition placeholder:text-gray-400 resize-none"
               />
             </div>
 
             <button
               type="submit"
               disabled={pending}
-              className="w-full px-6 py-3.5 rounded-xl text-white text-sm font-semibold flex items-center justify-center gap-2 transition hover:opacity-90 disabled:opacity-60 disabled:cursor-not-allowed"
+              className="w-full px-6 py-3.5 rounded-xl text-white text-sm sm:text-base font-semibold flex items-center justify-center gap-2 transition hover:opacity-90 disabled:opacity-60 disabled:cursor-not-allowed"
               style={{
                 background:
                   "linear-gradient(134.19deg, #BE5F47 27.13%, #D29D73 73.56%)",

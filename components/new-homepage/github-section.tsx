@@ -14,10 +14,10 @@ export default function GitHubSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <p className="text-[#BE5F47] uppercase tracking-wider text-sm mb-2">
+          <p className="text-[#BE5F47] uppercase tracking-wider text-sm sm:text-base mb-2">
             GITHUB
           </p>
-          <h2 className="text-4xl sm:text-5xl font-['Playfair_Display'] text-gray-900 mb-4">
+          <h2 className="text-4xl sm:text-5xl font-sans text-gray-900 mb-4">
             Contribution <span className="text-[#BE5F47]">Calendar</span>
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">

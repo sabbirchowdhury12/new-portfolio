@@ -122,7 +122,7 @@ export default function ProjectSlider({ images, title }: ProjectSliderProps) {
         )}
 
         {/* Zoom hint */}
-        <span className="absolute bottom-3 right-3 z-20 inline-flex items-center gap-1.5 bg-black/40 text-white text-xs px-2.5 py-1 rounded-full pointer-events-none">
+        <span className="absolute bottom-3 right-3 z-20 inline-flex items-center gap-1.5 bg-black/40 text-white text-xs sm:text-sm px-2.5 py-1 rounded-full pointer-events-none">
           <ZoomIn className="w-3.5 h-3.5" />
           View
         </span>
@@ -214,7 +214,7 @@ export default function ProjectSlider({ images, title }: ProjectSliderProps) {
                   <ChevronRight className="w-7 h-7" />
                 </button>
 
-                <div className="absolute bottom-5 left-1/2 -translate-x-1/2 z-20 text-white text-sm bg-white/10 px-3 py-1.5 rounded-full">
+                <div className="absolute bottom-5 left-1/2 -translate-x-1/2 z-20 text-white text-sm sm:text-base bg-white/10 px-3 py-1.5 rounded-full">
                   {lightboxIndex + 1} / {count}
                 </div>
               </>

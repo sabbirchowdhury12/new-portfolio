@@ -82,21 +82,21 @@ export default function DocsPage() {
         <div className="p-6 pt-16 lg:pt-6">
           <Link
             href="/blog"
-            className="flex items-center gap-2 text-sm font-semibold text-gray-900 dark:text-white mb-6 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+            className="flex items-center gap-2 text-sm sm:text-base font-semibold text-gray-900 dark:text-white mb-6 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
           >
             <FileText className="w-4 h-4" />
             Blog with Sabbir
           </Link>
 
           {categories.length === 0 ? (
-            <p className="text-sm text-gray-500">No documents available</p>
+            <p className="text-sm sm:text-base text-gray-500">No documents available</p>
           ) : (
             <div className="space-y-4">
               {categories.map((category) => (
                 <div key={category.id}>
                   <button
                     onClick={() => toggleCategory(category.id)}
-                    className="flex items-center gap-2 w-full px-3 py-2 text-sm font-medium text-left text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg transition-colors"
+                    className="flex items-center gap-2 w-full px-3 py-2 text-sm sm:text-base font-medium text-left text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg transition-colors"
                   >
                     {expandedCategories.has(category.id) ? (
                       <ChevronDown className="w-4 h-4" />
@@ -113,7 +113,7 @@ export default function DocsPage() {
                           key={doc.id}
                           href={`/blog/${category.slug}/${doc.slug}`}
                           onClick={() => setSidebarOpen(false)}
-                          className="block px-3 py-2 text-sm text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg transition-colors"
+                          className="block px-3 py-2 text-sm sm:text-base text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg transition-colors"
                         >
                           {doc.title}
                         </Link>
@@ -136,7 +136,7 @@ export default function DocsPage() {
 
       <main className="flex-1 lg:ml-0 min-w-0 p-4 lg:p-12">
         <div className="px-0 lg:px-4 mx-auto max-w-4xl">
-          <h1 className="text-2xl lg:text-4xl font-bold text-gray-900 dark:text-white mb-4">
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 dark:text-white mb-4">
             Documentation
           </h1>
           <p className="text-gray-600 dark:text-gray-400 mb-8">
@@ -151,7 +151,7 @@ export default function DocsPage() {
                   key={category.id}
                   className="p-6 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900"
                 >
-                  <h2 className="text-xl font-semibold text-gray-900 dark:text-white mb-3">
+                  <h2 className="text-xl sm:text-2xl font-semibold text-gray-900 dark:text-white mb-3">
                     {category.name}
                   </h2>
                   <ul className="space-y-2">
@@ -166,7 +166,7 @@ export default function DocsPage() {
                       </li>
                     ))}
                     {category.documents.length > 5 && (
-                      <li className="text-sm text-gray-500">
+                      <li className="text-sm sm:text-base text-gray-500">
                         +{category.documents.length - 5} more...
                       </li>
                     )}

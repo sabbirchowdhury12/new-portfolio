@@ -46,7 +46,7 @@ const experiences = [
     icon: GraduationCap,
     title: "BSS (Hons)",
     company: "GOVT. DEBENDRA COLLEGE",
-    period: "2019 - Present",
+    period: "2019 - 2025",
     color: "#BE5F47",
     achievements: [],
   },
@@ -64,15 +64,15 @@ function Card({ exp }: { exp: (typeof experiences)[number] }) {
         </div>
 
         <div className="flex-1">
-          <h3 className="text-xl font-semibold text-gray-900 mb-1">
+          <h3 className="text-xl sm:text-2xl font-semibold text-gray-900 mb-1">
             {exp.title}
           </h3>
-          <p className="text-sm font-medium mb-2" style={{ color: exp.color }}>
+          <p className="text-sm sm:text-base font-medium mb-2" style={{ color: exp.color }}>
             {exp.company}
           </p>
 
           {exp.achievements?.length > 0 && (
-            <ul className="text-sm text-gray-600 space-y-2 mt-4 list-disc list-inside">
+            <ul className="text-sm sm:text-base text-gray-600 space-y-2 mt-4 list-disc list-inside">
               {exp.achievements.map((a, i) => (
                 <li key={i} className="leading-relaxed">
                   {a}
@@ -92,10 +92,10 @@ export default function ExperienceSection() {
       <div className="max-w-6xl mx-auto px-4 sm:px-8">
         {/* Header */}
         <div className="text-center mb-12">
-          <p className="text-[#BE5F47] uppercase tracking-wider text-sm mb-2">
+          <p className="text-[#BE5F47] uppercase tracking-wider text-sm sm:text-base mb-2">
             EXPERIENCE
           </p>
-          <h2 className="text-4xl sm:text-5xl font-['Playfair_Display'] text-gray-900 mb-4">
+          <h2 className="text-4xl sm:text-5xl font-sans text-gray-900 mb-4">
             My Professional <span className="text-[#BE5F47]">Journey</span>
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
@@ -133,7 +133,7 @@ export default function ExperienceSection() {
                       ) : (
                         // period on left when card is on right (matches screenshot)
                         <div
-                          className="text-sm font-medium justify-self-end"
+                          className="text-sm sm:text-base font-medium justify-self-end"
                           style={{ color: exp.color }}
                         >
                           {exp.period}
@@ -164,7 +164,7 @@ export default function ExperienceSection() {
                       ) : (
                         // period on right when card is on left (matches screenshot)
                         <div
-                          className="text-sm font-medium"
+                          className="text-sm sm:text-base font-medium"
                           style={{ color: exp.color }}
                         >
                           {exp.period}
@@ -188,18 +188,18 @@ export default function ExperienceSection() {
                         </div>
 
                         <div className="flex-1">
-                          <h3 className="text-xl font-semibold text-gray-900 mb-1">
+                          <h3 className="text-xl sm:text-2xl font-semibold text-gray-900 mb-1">
                             {exp.title}
                           </h3>
                           <p
-                            className="text-sm font-medium mb-2"
+                            className="text-sm sm:text-base font-medium mb-2"
                             style={{ color: exp.color }}
                           >
                             {exp.company}
                           </p>
 
                           <div
-                            className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium mb-3"
+                            className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs sm:text-sm font-medium mb-3"
                             style={{
                               backgroundColor: `${exp.color}20`,
                               color: exp.color,
@@ -209,7 +209,7 @@ export default function ExperienceSection() {
                           </div>
 
                           {exp.achievements?.length > 0 && (
-                            <ul className="text-sm text-gray-600 space-y-2 mt-4 list-disc list-inside">
+                            <ul className="text-sm sm:text-base text-gray-600 space-y-2 mt-4 list-disc list-inside">
                               {exp.achievements.map((a, i) => (
                                 <li key={i} className="leading-relaxed">
                                   {a}

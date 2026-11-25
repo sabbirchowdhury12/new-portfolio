@@ -22,17 +22,19 @@ export default function NewHomepage() {
   return (
     <div className="min-h-screen bg-[#F5E6D3]">
       {/* Hero Section with Gradient Background */}
-      <div
-        className="rounded-b-[120px] relative overflow-hidden"
-        style={{
-          background:
-            "linear-gradient(134.19deg, #BE5F47 27.13%, #D29D73 73.56%)",
-        }}
-      >
+      <div className="relative">
         <Navigation />
-        <Hero />
-        <TechMarquee />
-        <StatsSection />
+        <div
+          className="rounded-b-[120px] overflow-hidden"
+          style={{
+            background:
+              "linear-gradient(134.19deg, #BE5F47 27.13%, #D29D73 73.56%)",
+          }}
+        >
+          <Hero />
+          <TechMarquee />
+          <StatsSection />
+        </div>
       </div>
       <AboutSection />
 

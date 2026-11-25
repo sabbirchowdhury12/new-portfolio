@@ -216,7 +216,7 @@ export default function LessonViewer() {
             <PanelLeft className="h-4 w-4" />
           </button>
 
-          <div className="hidden min-w-0 items-center gap-2 text-sm sm:flex">
+          <div className="hidden min-w-0 items-center gap-2 text-sm sm:text-base sm:flex">
             <Link
               href="/learn"
               className="hidden text-[#8B6B5B] transition hover:text-[#BE5F47] sm:inline"
@@ -240,7 +240,7 @@ export default function LessonViewer() {
             <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#BE5F47]/10 pb-5">
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[#BE5F47]">
+                  <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#BE5F47]">
                     {isBangla
                       ? `পাঠ ${activeIndex + 1} / ${topics.length}`
                       : `Lesson ${activeIndex + 1} of ${topics.length}`}
@@ -248,7 +248,7 @@ export default function LessonViewer() {
                   {activeGroup && (
                     <>
                       <span className="h-1 w-1 rounded-full bg-[#BE5F47]/40" />
-                      <p className="text-xs text-[#8B6B5B]">
+                      <p className="text-xs sm:text-sm text-[#8B6B5B]">
                         {activeGroup.label[language]}
                       </p>
                     </>
@@ -256,13 +256,13 @@ export default function LessonViewer() {
                 </div>
                 <h1
                   className={`mt-2 text-2xl font-semibold sm:text-3xl ${
-                    isBangla ? "font-['Noto_Sans_Bengali']" : "font-['Playfair_Display']"
+                    isBangla ? "font-['Noto_Sans_Bengali']" : "font-sans"
                   }`}
                 >
                   {activeTopic.title[language]}
                 </h1>
               </div>
-              <span className="rounded-full bg-[#BE5F47]/10 px-3 py-1 text-xs font-medium text-[#BE5F47]">
+              <span className="rounded-full bg-[#BE5F47]/10 px-3 py-1 text-xs sm:text-sm font-medium text-[#BE5F47]">
                 {isBangla ? "বাংলা" : "English"}
               </span>
             </div>
@@ -284,7 +284,7 @@ export default function LessonViewer() {
                 type="button"
                 disabled={activeIndex === 0}
                 onClick={() => setActiveIndex((index) => index - 1)}
-                className="inline-flex items-center gap-2 rounded-full border border-[#BE5F47]/20 bg-white px-4 py-2 text-sm transition hover:border-[#BE5F47] disabled:cursor-not-allowed disabled:opacity-40"
+                className="inline-flex items-center gap-2 rounded-full border border-[#BE5F47]/20 bg-white px-4 py-2 text-sm sm:text-base transition hover:border-[#BE5F47] disabled:cursor-not-allowed disabled:opacity-40"
               >
                 <ArrowLeft className="h-4 w-4" />
                 {isBangla ? "আগের পাঠ" : "Previous"}
@@ -293,7 +293,7 @@ export default function LessonViewer() {
                 type="button"
                 disabled={activeIndex === topics.length - 1}
                 onClick={() => setActiveIndex((index) => index + 1)}
-                className="inline-flex items-center gap-2 rounded-full bg-[#BE5F47] px-4 py-2 text-sm text-white transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
+                className="inline-flex items-center gap-2 rounded-full bg-[#BE5F47] px-4 py-2 text-sm sm:text-base text-white transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
               >
                 {isBangla ? "পরের পাঠ" : "Next"}
                 <ArrowRight className="h-4 w-4" />

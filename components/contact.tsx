@@ -39,7 +39,7 @@ export default function Contact() {
             key={card?.title}
             className="flex flex-col p-4 shadow border flex-1 rounded-lg"
           >
-            <p className="text-center flex items-center justify-center text-xl">
+            <p className="text-center flex items-center justify-center text-xl sm:text-2xl">
               {card?.icon}
             </p>
             <p className="mt-2">{card?.title}</p>

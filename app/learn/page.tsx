@@ -30,16 +30,16 @@ export default function LearnPage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-8 py-10 sm:py-14">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-sm text-white/80 hover:text-white transition"
+            className="inline-flex items-center gap-2 text-sm sm:text-base text-white/80 hover:text-white transition"
           >
             <ArrowLeft className="w-4 h-4" />
             Back to home
           </Link>
 
-          <p className="mt-10 text-sm uppercase tracking-[0.2em] text-white/80">
+          <p className="mt-10 text-sm sm:text-base uppercase tracking-[0.2em] text-white/80">
             Learn with Sabbir
           </p>
-          <h1 className="mt-3 text-3xl sm:text-5xl font-semibold font-['Playfair_Display']">
+          <h1 className="mt-3 text-3xl sm:text-5xl font-semibold font-sans">
             Learn something new
           </h1>
           <p className="mt-4 max-w-2xl text-white/85 leading-relaxed">
@@ -50,7 +50,7 @@ export default function LearnPage() {
       </div>
 
       <section className="max-w-5xl mx-auto px-4 sm:px-8 py-12 sm:py-16">
-        <div className="flex items-center gap-2 text-[#BE5F47] font-['Playfair_Display'] text-lg font-semibold mb-6">
+        <div className="flex items-center gap-2 text-[#BE5F47] font-sans text-lg sm:text-xl font-semibold mb-6">
           <BookOpen className="w-5 h-5" />
           Topics
         </div>
@@ -63,25 +63,25 @@ export default function LearnPage() {
               className="group p-6 rounded-2xl bg-white border border-[#BE5F47]/15 shadow-sm hover:shadow-lg hover:-translate-y-1 transition"
             >
               <div className="flex items-start justify-between gap-4">
-                <h2 className="text-xl font-semibold font-['Playfair_Display']">
+                <h2 className="text-xl sm:text-2xl font-semibold font-sans">
                   {topic.title}
                 </h2>
                 <ArrowRight className="w-5 h-5 text-[#BE5F47] shrink-0 transition group-hover:translate-x-1" />
               </div>
-              <p className="mt-3 text-sm leading-relaxed text-gray-600">
+              <p className="mt-3 text-sm sm:text-base leading-relaxed text-gray-600">
                 {topic.description}
               </p>
-              <span className="mt-5 inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#BE5F47]/10 text-[#BE5F47]">
+              <span className="mt-5 inline-block text-xs sm:text-sm font-medium px-3 py-1 rounded-full bg-[#BE5F47]/10 text-[#BE5F47]">
                 {topic.tag}
               </span>
-              <p className="mt-3 text-xs text-gray-500">
+              <p className="mt-3 text-xs sm:text-sm text-gray-500">
                 {lessons.length} lessons · English + বাংলা
               </p>
             </Link>
           ))}
         </div>
 
-        <p className="mt-8 text-sm text-gray-600">
+        <p className="mt-8 text-sm sm:text-base text-gray-600">
           More topics are on the way — check back soon.
         </p>
       </section>

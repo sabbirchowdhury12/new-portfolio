@@ -20,7 +20,7 @@ export default function AutomationHero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
-          className="inline-flex items-center gap-2 text-white/90 uppercase tracking-wider text-sm mb-6 px-4 py-1.5 rounded-full border border-white/30 bg-white/10 backdrop-blur-sm"
+          className="inline-flex items-center gap-2 text-white/90 uppercase tracking-wider text-sm sm:text-base mb-6 px-4 py-1.5 rounded-full border border-white/30 bg-white/10 backdrop-blur-sm"
         >
           AI & Automation Engineering
         </motion.p>
@@ -29,7 +29,7 @@ export default function AutomationHero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="text-4xl sm:text-6xl lg:text-7xl font-['Playfair_Display'] text-white mb-6"
+          className="text-4xl sm:text-6xl lg:text-7xl font-sans text-white mb-6"
         >
           Stop Doing Repetitive
           <br />
@@ -56,14 +56,14 @@ export default function AutomationHero() {
         >
           <a
             href="#services"
-            className="inline-flex items-center justify-center gap-2 bg-white text-[#BE5F47] px-8 py-3.5 rounded-full font-semibold text-sm hover:opacity-90 transition"
+            className="inline-flex items-center justify-center gap-2 bg-white text-[#BE5F47] px-8 py-3.5 rounded-full font-semibold text-sm sm:text-base hover:opacity-90 transition"
           >
             Explore Services
             <ArrowRight className="w-4 h-4" />
           </a>
           <a
             href="#process"
-            className="inline-flex items-center justify-center gap-2 bg-white/10 text-white px-8 py-3.5 rounded-full font-semibold text-sm border border-white/30 hover:bg-white/20 transition"
+            className="inline-flex items-center justify-center gap-2 bg-white/10 text-white px-8 py-3.5 rounded-full font-semibold text-sm sm:text-base border border-white/30 hover:bg-white/20 transition"
           >
             How I Work
           </a>

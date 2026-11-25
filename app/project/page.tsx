@@ -16,7 +16,7 @@ export default function ProjectsPage() {
         <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#BE5F47] to-[#D29D73] flex items-center justify-center mx-auto mb-6 shadow-lg">
           <FolderOpen className="w-7 h-7 text-white" />
         </div>
-        <h1 className="text-3xl font-bold text-gray-900 dark:text-white mb-3 font-['Playfair_Display']">
+        <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-3 font-sans">
           Project Showcase
         </h1>
         <p className="text-gray-500 dark:text-gray-400 mb-8">
@@ -31,10 +31,10 @@ export default function ProjectsPage() {
               className="flex items-center justify-between p-4 rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-md hover:border-[#BE5F47]/30 dark:hover:border-[#D29D73]/30 transition-all group"
             >
               <div className="text-left">
-                <h2 className="text-lg font-bold text-gray-900 dark:text-white group-hover:text-[#BE5F47] dark:group-hover:text-[#D29D73] transition-colors">
+                <h2 className="text-lg sm:text-xl font-bold text-gray-900 dark:text-white group-hover:text-[#BE5F47] dark:group-hover:text-[#D29D73] transition-colors">
                   {project.name}
                 </h2>
-                <p className="text-sm text-gray-500 dark:text-gray-400">
+                <p className="text-sm sm:text-base text-gray-500 dark:text-gray-400">
                   {project.tagline}
                 </p>
               </div>

@@ -27,7 +27,7 @@ export default function Project({ project }: { project: any }) {
         transition={{ type: "spring", stiffness: 180, damping: 12 }}
         className="shadow-lg p-4 rounded-lg dark:bg-[#1D2432] bg-white/80 border border-gray-200 dark:border-gray-700 transition-all"
       >
-        <p className="text-xl font-bold text-center my-3 dark:text-white/80">
+        <p className="text-xl sm:text-2xl font-bold text-center my-3 dark:text-white/80">
           {project.title}
         </p>
 
@@ -57,7 +57,7 @@ export default function Project({ project }: { project: any }) {
         </ul>
 
         {/* Links */}
-        <div className="flex justify-center items-center gap-5 text-2xl text-gray-700 dark:text-white/80 mt-4">
+        <div className="flex justify-center items-center gap-5 text-2xl sm:text-3xl text-gray-700 dark:text-white/80 mt-4">
           {project.client && (
             <a
               href={project.client}

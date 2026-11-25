@@ -31,8 +31,8 @@ export default function TechMarquee() {
                   />
                 </div>
                 <span
-                  className="text-white/80 text-xl tracking-wider transition-colors duration-300 group-hover:text-white"
-                  style={{ fontFamily: "'Playfair Display', serif" }}
+                  className="text-white/80 text-xl sm:text-2xl tracking-wider transition-colors duration-300 group-hover:text-white"
+                  style={{ fontFamily: 'Arial, Helvetica, sans-serif' }}
                 >
                   {tech.name}
                 </span>

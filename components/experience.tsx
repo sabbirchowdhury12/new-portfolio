@@ -29,7 +29,7 @@ export default function Experience() {
               >
                 {/* MOBILE */}
                 <div className="md:hidden">
-                  <div className="mb-2 text-sm text-gray-500 dark:text-white/60">
+                  <div className="mb-2 text-sm sm:text-base text-gray-500 dark:text-white/60">
                     {item.date}
                   </div>
                   <ExperienceCard item={item} theme={theme} />
@@ -52,7 +52,7 @@ export default function Experience() {
 
                     {/* right date */}
                     <div className="hidden md:flex items-center">
-                      <span className="text-sm text-gray-500 dark:text-white/60">
+                      <span className="text-sm sm:text-base text-gray-500 dark:text-white/60">
                         {item.date}
                       </span>
                     </div>
@@ -61,7 +61,7 @@ export default function Experience() {
                   <>
                     {/* left date */}
                     <div className="hidden md:flex items-center justify-end">
-                      <span className="text-sm text-gray-500 dark:text-white/60">
+                      <span className="text-sm sm:text-base text-gray-500 dark:text-white/60">
                         {item.date}
                       </span>
                     </div>
@@ -107,12 +107,12 @@ function ExperienceCard({
       <h3 className="font-semibold text-gray-900 dark:text-white">
         {item.title}
       </h3>
-      <p className="mt-2 text-sm font-semibold uppercase text-gray-700 dark:text-white/80">
+      <p className="mt-2 text-sm sm:text-base font-semibold uppercase text-gray-700 dark:text-white/80">
         {item.location}
       </p>
 
       {item.description && (
-        <p className="mt-3 text-sm leading-7 text-gray-600 dark:text-white/70">
+        <p className="mt-3 text-sm sm:text-base leading-7 text-gray-600 dark:text-white/70">
           {item.description}
         </p>
       )}

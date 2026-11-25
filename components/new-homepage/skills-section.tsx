@@ -11,24 +11,25 @@ const skillsData = [
       "React.js, Next.js, Redux, Tailwind CSS, ShadCN, Styled-components, Framer-motion",
   },
   {
-    image: "/service/mobile-app-phone.svg",
-    title: "Mobile Development",
-    skills: "React Native, Expo, Mobile UI/UX, Cross-platform Development",
-  },
-  {
     image: "/service/backend.svg",
     title: "Backend",
     skills: "Node.js, Express.js, Nest.js, REST API, Prisma, JWT, Mongoose",
   },
   {
     image: "/service/language.svg",
-    title: "Language",
+    title: "Languages",
     skills: "JavaScript (ES6+), TypeScript",
   },
   {
     image: "/service/database-svgrepo-com.svg",
     title: "Database",
     skills: "MongoDB, PostgreSQL",
+  },
+  {
+    image: "/service/mobile-app-phone.svg",
+    title: "Testing",
+    skills:
+      "Playwright (E2E, API), Jest, Page Object Model, Network Mocking, Accessibility Testing (axe)",
   },
   {
     image: "/service/clouded-cloud-svgrepo-com.svg",
@@ -38,8 +39,23 @@ const skillsData = [
   },
   {
     image: "/service/payment-method.svg",
+    title: "E-Commerce / CMS",
+    skills: "Shopify",
+  },
+  {
+    image: "/service/payment-method.svg",
     title: "Payment Integration",
-    skills: "PayPal, Razorpay, Stripe, SSLCommerz",
+    skills: "PayPal, Razorpay, Stripe, SSLCommerz, Cashfree",
+  },
+  {
+    image: "/service/mobile-app-phone.svg",
+    title: "AI & Automation",
+    skills: "OpenAI API, Prompt Engineering, MediaPipe, n8n",
+  },
+  {
+    image: "/service/backend.svg",
+    title: "Basic",
+    skills: "Python, Docker, CI/CD, System Design, React Native (Expo)",
   },
 ];
 
@@ -63,10 +79,10 @@ export default function SkillsSection() {
             transition={{ duration: 0.6 }}
             className="max-w-xl"
           >
-            <p className="mb-2 text-sm uppercase tracking-wider text-[#BE5F47]">
+            <p className="mb-2 text-sm sm:text-base uppercase tracking-wider text-[#BE5F47]">
               SKILLS
             </p>
-            <h2 className="mb-5 font-['Playfair_Display'] text-4xl leading-tight text-gray-900 sm:text-5xl">
+            <h2 className="mb-5 font-sans text-4xl leading-tight text-gray-900 sm:text-5xl">
               Technologies{" "}
               <span className="text-[#BE5F47]">I work with</span>
             </h2>
@@ -115,14 +131,14 @@ export default function SkillsSection() {
 
                 <div className="min-w-0">
                   <div className="mb-2 flex items-center justify-between gap-4">
-                    <h3 className="font-['Playfair_Display'] text-xl font-semibold text-gray-900 sm:text-2xl">
+                    <h3 className="font-sans text-xl font-semibold text-gray-900 sm:text-2xl">
                       {skill.title}
                     </h3>
-                    <span className="hidden font-['Playfair_Display'] text-3xl text-[#BE5F47]/25 sm:block">
+                    <span className="hidden font-sans text-3xl sm:text-4xl text-[#BE5F47]/25 sm:block">
                       {String(index + 1).padStart(2, "0")}
                     </span>
                   </div>
-                  <p className="font-['Playfair_Display'] text-sm leading-relaxed text-gray-600 sm:text-base">
+                  <p className="font-sans text-sm leading-relaxed text-gray-600 sm:text-base">
                     {skill.skills}
                   </p>
                 </div>

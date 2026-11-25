@@ -76,10 +76,10 @@ export default function ServicesSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14"
         >
-          <p className="text-[#BE5F47] uppercase tracking-wider text-sm mb-2">
+          <p className="text-[#BE5F47] uppercase tracking-wider text-sm sm:text-base mb-2">
             SERVICES
           </p>
-          <h2 className="text-4xl sm:text-5xl font-['Playfair_Display'] text-gray-900 mb-4">
+          <h2 className="text-4xl sm:text-5xl font-sans text-gray-900 mb-4">
             What I Can <span className="text-[#BE5F47]">Automate</span>
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
@@ -113,7 +113,7 @@ export default function ServicesSection() {
                     >
                       <Icon className="w-8 h-8 text-white" />
                     </div>
-                    <span className="text-3xl font-['Playfair_Display'] text-[#BE5F47]/40">
+                    <span className="text-3xl sm:text-4xl font-sans text-[#BE5F47]/40">
                       {service.id}
                     </span>
                   </div>
@@ -121,7 +121,7 @@ export default function ServicesSection() {
 
                 {/* Content */}
                 <div className="min-w-0 flex-1">
-                  <h3 className="text-xl sm:text-2xl font-['Playfair_Display'] text-gray-900 mb-3">
+                  <h3 className="text-xl sm:text-2xl font-sans text-gray-900 mb-3">
                     {service.title}
                   </h3>
                   <p className="text-gray-700 leading-relaxed mb-5">
@@ -129,14 +129,14 @@ export default function ServicesSection() {
                   </p>
 
                   <div className="flex flex-wrap items-center gap-2 mb-4">
-                    <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#BE5F47] uppercase tracking-wider">
+                    <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-[#BE5F47] uppercase tracking-wider">
                       <Wrench className="w-3.5 h-3.5" />
                       Tools:
                     </span>
                     {service.tools.map((tool) => (
                       <span
                         key={tool}
-                        className="px-3 py-1 rounded-full bg-[#FFE8DC] text-[#BE5F47] text-xs font-medium"
+                        className="px-3 py-1 rounded-full bg-[#FFE8DC] text-[#BE5F47] text-xs sm:text-sm font-medium"
                       >
                         {tool}
                       </span>
@@ -146,7 +146,7 @@ export default function ServicesSection() {
                   {service.example && (
                     <div className="flex items-start gap-3 p-4 rounded-2xl bg-gray-50 border border-gray-100">
                       <Lightbulb className="w-5 h-5 text-[#BE5F47] shrink-0 mt-0.5" />
-                      <p className="text-sm text-gray-700 leading-relaxed">
+                      <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                         <span className="font-semibold text-gray-900">
                           Example:{" "}
                         </span>

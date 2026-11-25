@@ -54,12 +54,12 @@ export default function ProcessSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <p className="inline-flex items-center gap-2 text-[#BE5F47] uppercase tracking-wider text-sm mb-3">
+          <p className="inline-flex items-center gap-2 text-[#BE5F47] uppercase tracking-wider text-sm sm:text-base mb-3">
             <span className="w-6 h-px bg-[#BE5F47]/60" />
             HOW I WORK
             <span className="w-6 h-px bg-[#BE5F47]/60" />
           </p>
-          <h2 className="text-4xl sm:text-5xl font-['Playfair_Display'] text-gray-900 mb-4">
+          <h2 className="text-4xl sm:text-5xl font-sans text-gray-900 mb-4">
             From Discovery to{" "}
             <span className="text-[#BE5F47]">Deployment</span>
           </h2>
@@ -118,10 +118,10 @@ export default function ProcessSection() {
                   <span className="inline-block text-[10px] font-bold uppercase tracking-[0.25em] text-[#BE5F47]/70 mb-1.5">
                     Step {String(index + 1).padStart(2, "0")}
                   </span>
-                  <h3 className="text-lg font-['Playfair_Display'] text-gray-900 mb-2">
+                  <h3 className="text-lg sm:text-xl font-sans text-gray-900 mb-2">
                     {step.title}
                   </h3>
-                  <p className="text-sm text-gray-600 leading-relaxed">
+                  <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
                     {step.description}
                   </p>
                 </div>
@@ -166,10 +166,10 @@ export default function ProcessSection() {
                   <span className="block text-[10px] font-bold uppercase tracking-[0.25em] text-[#BE5F47]/70 mb-1">
                     Step {String(index + 1).padStart(2, "0")}
                   </span>
-                  <h3 className="text-lg font-['Playfair_Display'] text-gray-900 mb-1">
+                  <h3 className="text-lg sm:text-xl font-sans text-gray-900 mb-1">
                     {step.title}
                   </h3>
-                  <p className="text-sm text-gray-600 leading-relaxed">
+                  <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
                     {step.description}
                   </p>
                 </div>

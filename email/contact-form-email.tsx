@@ -35,17 +35,17 @@ export default function ContactFormEmail({
         <Body className="bg-gray-100 text-black">
           <Container>
             <Section className="bg-white my-10 px-10 py-6 rounded-md shadow-sm">
-              <Heading className="text-2xl text-gray-900">
+              <Heading className="text-2xl sm:text-3xl text-gray-900">
                 New message from {senderName}
               </Heading>
               {subject && (
-                <Text className="text-sm font-semibold text-gray-900">
+                <Text className="text-sm sm:text-base font-semibold text-gray-900">
                   Subject: <span className="font-normal">{subject}</span>
                 </Text>
               )}
-              <Text className="text-base text-gray-700">{message}</Text>
+              <Text className="text-base sm:text-lg text-gray-700">{message}</Text>
               <Hr />
-              <Text className="text-sm text-gray-500">
+              <Text className="text-sm sm:text-base text-gray-500">
                 Reply to: {senderName} - {senderEmail}
               </Text>
             </Section>

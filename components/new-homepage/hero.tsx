@@ -5,14 +5,14 @@ import { motion } from "framer-motion";
 
 export default function Hero() {
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-8 py-8 sm:py-16 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+    <div className="max-w-7xl mx-auto px-4 sm:px-8 pt-28 pb-8 sm:pt-32 sm:pb-16 lg:pt-36 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
       {/* Left Content */}
       <motion.div
         initial={{ opacity: 0, x: -50 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.8 }}
       >
-        <h2 className="text-white text-4xl sm:text-5xl lg:text-6xl font-['Playfair_Display'] leading-tight mb-4 sm:mb-6">
+        <h2 className="text-white text-4xl sm:text-5xl lg:text-6xl font-sans leading-tight mb-4 sm:mb-6">
           Tech Lead &<br />
           Full-Stack Developer
         </h2>
@@ -34,13 +34,13 @@ export default function Hero() {
           <a
             href="/cv.pdf"
             download="sabbir-chowdhury-resume.pdf"
-            className="bg-[#264653] text-white px-8 py-3 rounded-full hover:opacity-90 transition text-center font-['Playfair_Display']"
+            className="bg-[#264653] text-white px-8 py-3 rounded-full hover:opacity-90 transition text-center font-sans"
           >
             Download Resume
           </a>
           <a
             href="#contact"
-            className="bg-white text-[#BE5F47] px-8 py-3 rounded-full hover:opacity-90 transition text-center font-['Playfair_Display']"
+            className="bg-white text-[#BE5F47] px-8 py-3 rounded-full hover:opacity-90 transition text-center font-sans"
           >
             Contact me
           </a>

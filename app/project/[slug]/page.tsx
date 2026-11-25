@@ -92,27 +92,27 @@ export default function ProjectDetailPage({
       >
         <div className="max-w-5xl mx-auto px-4 sm:px-8">
           <div className="flex flex-wrap items-center gap-3 mb-4">
-            <span className="px-3 py-1 text-xs font-medium rounded-full bg-white/15 text-white/90 backdrop-blur-sm border border-white/15">
+            <span className="px-3 py-1 text-xs sm:text-sm font-medium rounded-full bg-white/15 text-white/90 backdrop-blur-sm border border-white/15">
               {project.category}
             </span>
-            <span className="px-3 py-1 text-xs font-medium rounded-full bg-emerald-400/20 text-emerald-100 border border-emerald-400/20">
+            <span className="px-3 py-1 text-xs sm:text-sm font-medium rounded-full bg-emerald-400/20 text-emerald-100 border border-emerald-400/20">
               {t(project.status, project.statusBn, lang)}
             </span>
 
             {/* Language Toggle */}
             <button
               onClick={() => setLang(lang === "en" ? "bn" : "en")}
-              className="ml-auto flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-full bg-white/15 text-white/90 backdrop-blur-sm border border-white/15 hover:bg-white/25 transition-colors"
+              className="ml-auto flex items-center gap-1.5 px-3 py-1.5 text-xs sm:text-sm font-medium rounded-full bg-white/15 text-white/90 backdrop-blur-sm border border-white/15 hover:bg-white/25 transition-colors"
             >
               <Languages className="w-3.5 h-3.5" />
               {lang === "en" ? "বাংলা" : "English"}
             </button>
           </div>
 
-          <h1 className="text-4xl lg:text-6xl font-bold text-white mb-3 font-['Playfair_Display']">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-3 font-sans">
             {project.name}
           </h1>
-          <p className="text-lg text-white/75 max-w-2xl mb-6">
+          <p className="text-lg sm:text-xl text-white/75 max-w-2xl mb-6">
             {t(project.tagline, project.taglineBn, lang)}
           </p>
           <div className="flex flex-wrap items-center gap-3">
@@ -121,7 +121,7 @@ export default function ProjectDetailPage({
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-[#BE5F47] font-semibold text-sm hover:shadow-lg transition-shadow"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-[#BE5F47] font-semibold text-sm sm:text-base hover:shadow-lg transition-shadow"
               >
                 <ExternalLink className="w-4 h-4" />
                 {project.liveUrlLabel || "Live Demo"}
@@ -132,7 +132,7 @@ export default function ProjectDetailPage({
                 href={project.liveUrlAdmin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-[#BE5F47] font-semibold text-sm hover:shadow-lg transition-shadow"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-[#BE5F47] font-semibold text-sm sm:text-base hover:shadow-lg transition-shadow"
               >
                 <ExternalLink className="w-4 h-4" />
                 {project.liveUrlAdminLabel || "Admin Dashboard"}
@@ -140,7 +140,7 @@ export default function ProjectDetailPage({
             )}
             <Link
               href="/project"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 text-white border border-white/20 text-sm hover:bg-white/20 transition"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 text-white border border-white/20 text-sm sm:text-base hover:bg-white/20 transition"
             >
               {lang === "bn" ? "সব প্রজেক্ট" : "All Projects"}
             </Link>
@@ -165,10 +165,10 @@ export default function ProjectDetailPage({
                   <p className="text-[11px] font-bold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-2">
                     {t(cred.role, cred.roleBn, lang)}
                   </p>
-                  <p className="text-sm font-mono text-gray-800 dark:text-gray-200 mb-1">
+                  <p className="text-sm sm:text-base font-mono text-gray-800 dark:text-gray-200 mb-1">
                     {cred.email}
                   </p>
-                  <p className="text-sm font-mono text-gray-500 dark:text-gray-400">
+                  <p className="text-sm sm:text-base font-mono text-gray-500 dark:text-gray-400">
                     {cred.password}
                   </p>
                 </div>
@@ -193,7 +193,7 @@ export default function ProjectDetailPage({
                 className="flex items-start gap-3 p-4 rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 shadow-sm"
               >
                 <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
-                <span className="text-sm text-gray-700 dark:text-gray-300">
+                <span className="text-sm sm:text-base text-gray-700 dark:text-gray-300">
                   {highlight}
                 </span>
               </div>
@@ -213,14 +213,14 @@ export default function ProjectDetailPage({
                 key={cat.category}
                 className="p-5 rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 shadow-sm"
               >
-                <h3 className="text-sm font-bold text-gray-900 dark:text-white mb-3 uppercase tracking-wider">
+                <h3 className="text-sm sm:text-base font-bold text-gray-900 dark:text-white mb-3 uppercase tracking-wider">
                   {t(cat.category, cat.categoryBn, lang)}
                 </h3>
                 <div className="flex flex-wrap gap-2">
                   {cat.items.map((item) => (
                     <span
                       key={item}
-                      className="px-3 py-1.5 text-xs font-medium rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700"
+                      className="px-3 py-1.5 text-xs sm:text-sm font-medium rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700"
                     >
                       {item}
                     </span>
@@ -248,10 +248,10 @@ export default function ProjectDetailPage({
                     {roleIcons[role.icon] || <Users className="w-5 h-5" />}
                   </div>
                   <div>
-                    <h3 className="text-lg font-bold text-gray-900 dark:text-white">
+                    <h3 className="text-lg sm:text-xl font-bold text-gray-900 dark:text-white">
                       {t(role.role, role.roleBn, lang)}
                     </h3>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">
+                    <p className="text-sm sm:text-base text-gray-500 dark:text-gray-400">
                       {t(role.description, role.descriptionBn, lang)}
                     </p>
                   </div>
@@ -262,7 +262,7 @@ export default function ProjectDetailPage({
                       (feature, i) => (
                         <li
                           key={i}
-                          className="flex items-start gap-2.5 text-sm text-gray-600 dark:text-gray-400"
+                          className="flex items-start gap-2.5 text-sm sm:text-base text-gray-600 dark:text-gray-400"
                         >
                           <ChevronRight className="w-4 h-4 text-[#BE5F47] dark:text-[#D29D73] shrink-0 mt-0.5" />
                           {feature}
@@ -289,18 +289,18 @@ export default function ProjectDetailPage({
                 className="p-6 rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 shadow-sm"
               >
                 <div className="flex items-start justify-between gap-4 mb-3">
-                  <h3 className="text-lg font-bold text-gray-900 dark:text-white">
+                  <h3 className="text-lg sm:text-xl font-bold text-gray-900 dark:text-white">
                     {t(ai.name, ai.nameBn, lang)}
                   </h3>
                   <span className="px-2.5 py-1 text-[11px] font-medium rounded-full bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-300 shrink-0">
                     {t(ai.trigger, ai.triggerBn, lang)}
                   </span>
                 </div>
-                <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-3">
+                <p className="text-sm sm:text-base text-gray-600 dark:text-gray-400 leading-relaxed mb-3">
                   {t(ai.description, ai.descriptionBn, lang)}
                 </p>
                 {ai.output && (
-                  <p className="text-xs text-gray-500 dark:text-gray-500">
+                  <p className="text-xs sm:text-sm text-gray-500 dark:text-gray-500">
                     <span className="font-semibold">
                       {lang === "bn" ? "আউটপুট:" : "Output:"}
                     </span>{" "}
@@ -309,7 +309,7 @@ export default function ProjectDetailPage({
                 )}
                 {ai.supportedQueries && (
                   <div className="mt-3">
-                    <p className="text-xs font-semibold text-gray-500 dark:text-gray-400 mb-2">
+                    <p className="text-xs sm:text-sm font-semibold text-gray-500 dark:text-gray-400 mb-2">
                       {lang === "bn"
                         ? "সমর্থিত প্রশ্নসমূহ:"
                         : "Supported Queries:"}
@@ -332,7 +332,7 @@ export default function ProjectDetailPage({
                 )}
                 {ai.riskLevels && (
                   <div className="mt-4">
-                    <p className="text-xs font-semibold text-gray-500 dark:text-gray-400 mb-2">
+                    <p className="text-xs sm:text-sm font-semibold text-gray-500 dark:text-gray-400 mb-2">
                       {lang === "bn"
                         ? "ঝুঁকি শ্রেণীবিভাগ:"
                         : "Risk Classification:"}
@@ -353,7 +353,7 @@ export default function ProjectDetailPage({
                                     : "bg-red-500"
                               }`}
                             />
-                            <span className="text-xs font-bold text-gray-900 dark:text-white">
+                            <span className="text-xs sm:text-sm font-bold text-gray-900 dark:text-white">
                               {rl.level}
                             </span>
                             <span className="text-[10px] text-gray-400">
@@ -379,7 +379,7 @@ export default function ProjectDetailPage({
             icon={<Database className="w-5 h-5" />}
             title={t("Database Architecture", "ডেটাবেস স্থাপত্য", lang)}
           />
-          <p className="text-sm text-gray-600 dark:text-gray-400 mb-6">
+          <p className="text-sm sm:text-base text-gray-600 dark:text-gray-400 mb-6">
             {project.database.totalModels}{" "}
             {lang === "bn"
               ? "মডেল, ৭টি ডোমেইনে সাজানো"
@@ -391,10 +391,10 @@ export default function ProjectDetailPage({
                 key={domain.name}
                 className="p-5 rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 shadow-sm"
               >
-                <h3 className="text-sm font-bold text-gray-900 dark:text-white mb-2">
+                <h3 className="text-sm sm:text-base font-bold text-gray-900 dark:text-white mb-2">
                   {t(domain.name, domain.nameBn, lang)}
                 </h3>
-                <p className="text-xs text-gray-500 dark:text-gray-400 mb-3">
+                <p className="text-xs sm:text-sm text-gray-500 dark:text-gray-400 mb-3">
                   {t(domain.description, domain.descriptionBn, lang)}
                 </p>
                 <div className="flex flex-wrap gap-1.5">
@@ -432,10 +432,10 @@ export default function ProjectDetailPage({
                   <Lock className="w-4 h-4 text-red-500" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-gray-900 dark:text-white mb-1">
+                  <h4 className="text-sm sm:text-base font-bold text-gray-900 dark:text-white mb-1">
                     {t(item.aspect, item.aspectBn, lang)}
                   </h4>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">
+                  <p className="text-sm sm:text-base text-gray-600 dark:text-gray-400">
                     {t(item.detail, item.detailBn, lang)}
                   </p>
                 </div>
@@ -462,11 +462,11 @@ export default function ProjectDetailPage({
               >
                 <div className="flex items-center gap-2 mb-2">
                   <FileText className="w-4 h-4 text-[#BE5F47]" />
-                  <h3 className="text-sm font-bold text-gray-900 dark:text-white">
+                  <h3 className="text-sm sm:text-base font-bold text-gray-900 dark:text-white">
                     {t(doc.name, doc.nameBn, lang)}
                   </h3>
                 </div>
-                <p className="text-xs text-gray-500 dark:text-gray-400">
+                <p className="text-xs sm:text-sm text-gray-500 dark:text-gray-400">
                   {t(doc.contents, doc.contentsBn, lang)}
                 </p>
               </div>
@@ -493,7 +493,7 @@ export default function ProjectDetailPage({
                 <p className="text-[11px] font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-1">
                   {t(key, key, lang)}
                 </p>
-                <p className="text-sm font-medium text-gray-800 dark:text-gray-200">
+                <p className="text-sm sm:text-base font-medium text-gray-800 dark:text-gray-200">
                   {value}
                 </p>
               </div>
@@ -541,7 +541,7 @@ export default function ProjectDetailPage({
                   </div>
                 </div>
                 <div className="p-3">
-                  <p className="text-xs font-medium text-gray-700 dark:text-gray-300">
+                  <p className="text-xs sm:text-sm font-medium text-gray-700 dark:text-gray-300">
                     {t(img.caption, img.captionBn, lang)}
                   </p>
                 </div>
@@ -606,14 +606,14 @@ export default function ProjectDetailPage({
                   priority
                 />
               </div>
-              <p className="mt-4 text-sm text-white/80 text-center">
+              <p className="mt-4 text-sm sm:text-base text-white/80 text-center">
                 {t(
                   project.gallery[lightboxIndex].caption,
                   project.gallery[lightboxIndex].captionBn,
                   lang
                 )}
               </p>
-              <p className="mt-1 text-xs text-white/40">
+              <p className="mt-1 text-xs sm:text-sm text-white/40">
                 {lightboxIndex + 1} / {project.gallery.length}
               </p>
             </motion.div>
@@ -636,7 +636,7 @@ function SectionHeader({
       <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#BE5F47] to-[#D29D73] flex items-center justify-center text-white shadow-md">
         {icon}
       </div>
-      <h2 className="text-2xl font-bold text-gray-900 dark:text-white font-['Playfair_Display']">
+      <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white font-sans">
         {title}
       </h2>
     </div>

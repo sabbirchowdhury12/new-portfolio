@@ -43,7 +43,7 @@ export default function ProjectSidebar({
                 <FolderOpen className="w-4.5 h-4.5 text-white" />
               </div>
               <div>
-                <h2 className="text-sm font-bold text-gray-900 dark:text-white tracking-tight">
+                <h2 className="text-sm sm:text-base font-bold text-gray-900 dark:text-white tracking-tight">
                   Projects
                 </h2>
                 <p className="text-[11px] text-gray-500 dark:text-gray-400">
@@ -55,7 +55,7 @@ export default function ProjectSidebar({
             <Link
               href="/"
               aria-label="Back to portfolio"
-              className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:bg-[#BE5F47] hover:text-white transition-colors"
+              className="flex items-center gap-1.5 px-3 py-1.5 text-xs sm:text-sm font-medium rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:bg-[#BE5F47] hover:text-white transition-colors"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
               Back

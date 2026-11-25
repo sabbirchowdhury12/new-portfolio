@@ -18,7 +18,7 @@ export default function CtaSection() {
               "linear-gradient(134.19deg, #BE5F47 27.13%, #D29D73 73.56%)",
           }}
         >
-          <h2 className="text-3xl sm:text-5xl font-['Playfair_Display'] mb-4">
+          <h2 className="text-3xl sm:text-5xl font-sans mb-4">
             Ready to Eliminate Repetitive Manual Work?
           </h2>
           <p className="text-white/90 max-w-2xl mx-auto leading-relaxed mb-10">
@@ -28,14 +28,14 @@ export default function CtaSection() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href="mailto:sabbirchowdhury40854@gmail.com"
-              className="inline-flex items-center justify-center gap-2 bg-white text-[#BE5F47] px-8 py-3.5 rounded-full font-semibold text-sm hover:opacity-90 transition"
+              className="inline-flex items-center justify-center gap-2 bg-white text-[#BE5F47] px-8 py-3.5 rounded-full font-semibold text-sm sm:text-base hover:opacity-90 transition"
             >
               <Mail className="w-4 h-4" />
               Start a Project
             </a>
             <a
               href="/"
-              className="inline-flex items-center justify-center gap-2 bg-white/10 text-white px-8 py-3.5 rounded-full font-semibold text-sm border border-white/30 hover:bg-white/20 transition"
+              className="inline-flex items-center justify-center gap-2 bg-white/10 text-white px-8 py-3.5 rounded-full font-semibold text-sm sm:text-base border border-white/30 hover:bg-white/20 transition"
             >
               Back to Home
               <ArrowRight className="w-4 h-4" />

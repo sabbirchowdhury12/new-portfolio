@@ -159,7 +159,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
 
       <div className="p-6 flex flex-col justify-between flex-1">
         <div>
-          <h3 className="text-xl font-bold md:text-2xl font-['Playfair_Display']  text-gray-900 mb-2">
+          <h3 className="text-xl sm:text-2xl font-bold md:text-2xl font-sans  text-gray-900 mb-2">
             {project.title}
           </h3>
 
@@ -167,7 +167,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             {project.features.map((feature, i) => (
               <li
                 key={i}
-                className="flex items-start gap-2 text-sm text-gray-700"
+                className="flex items-start gap-2 text-sm sm:text-base text-gray-700"
               >
                 <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#BE5F47] shrink-0" />
                 {feature}
@@ -180,13 +180,13 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
           {project.tags.slice(0, 4).map((tag) => (
             <span
               key={tag}
-              className="px-2.5 py-0.5 bg-[#BE5F47]/10 text-[#BE5F47] text-xs rounded-full font-medium"
+              className="px-2.5 py-0.5 bg-[#BE5F47]/10 text-[#BE5F47] text-xs sm:text-sm rounded-full font-medium"
             >
               {tag}
             </span>
           ))}
           {project.tags.length > 4 && (
-            <span className="text-xs text-gray-400">
+            <span className="text-xs sm:text-sm text-gray-400">
               +{project.tags.length - 4}
             </span>
           )}
@@ -198,7 +198,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
               href={project.live}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1.5 text-sm text-gray-600 hover:text-[#BE5F47] transition-colors"
+              className="flex items-center gap-1.5 text-sm sm:text-base text-gray-600 hover:text-[#BE5F47] transition-colors"
             >
               <ExternalLink className="w-4 h-4" />
               Live Site
@@ -209,7 +209,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
               href={project.client}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1.5 text-sm text-gray-600 hover:text-[#BE5F47] transition-colors"
+              className="flex items-center gap-1.5 text-sm sm:text-base text-gray-600 hover:text-[#BE5F47] transition-colors"
             >
               <FaGithubSquare className="w-4 h-4" />
               Client
@@ -220,7 +220,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
               href={project.server}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1.5 text-sm text-gray-600 hover:text-[#BE5F47] transition-colors"
+              className="flex items-center gap-1.5 text-sm sm:text-base text-gray-600 hover:text-[#BE5F47] transition-colors"
             >
               <FaGithubSquare className="w-4 h-4" />
               Server
@@ -255,10 +255,10 @@ export default function ProjectsSection() {
       />
       <div className="relative max-w-7xl mx-auto px-4 sm:px-8">
         <motion.div style={{ y: headingY }} className="text-center mb-12">
-          <p className="text-white/80 uppercase tracking-wider text-sm mb-2">
+          <p className="text-white/80 uppercase tracking-wider text-sm sm:text-base mb-2">
             PROJECTS
           </p>
-          <h2 className="text-4xl sm:text-5xl font-['Playfair_Display'] text-white mb-4">
+          <h2 className="text-4xl sm:text-5xl font-sans text-white mb-4">
             Featured <span className="text-white/80">Projects</span>
           </h2>
           <p className="text-white/70 max-w-2xl mx-auto">

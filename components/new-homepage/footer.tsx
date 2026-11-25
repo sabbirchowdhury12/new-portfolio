@@ -30,11 +30,11 @@ export default function Footer() {
             className="lg:col-span-1"
           >
             <div className="flex items-center gap-3 mb-4">
-              <span className="text-2xl font-['Playfair_Display'] text-gray-900">
+              <span className="text-2xl sm:text-3xl font-sans text-gray-900">
                 Sabbir Chowdhury
               </span>
             </div>
-            <p className="text-gray-500 text-sm leading-relaxed">
+            <p className="text-gray-500 text-sm sm:text-base leading-relaxed">
               Full-Stack Developer & Tech Lead building scalable web
               applications with modern technologies.
             </p>
@@ -47,7 +47,7 @@ export default function Footer() {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
           >
-            <h3 className="text-lg font-['Playfair_Display'] text-gray-900 mb-4">
+            <h3 className="text-lg sm:text-xl font-sans text-gray-900 mb-4">
               Quick Links
             </h3>
             <ul className="space-y-3">
@@ -55,7 +55,7 @@ export default function Footer() {
                 <li key={link.label}>
                   <a
                     href={link.href}
-                    className="text-gray-500 hover:text-[#BE5F47] transition text-sm flex items-center gap-2"
+                    className="text-gray-500 hover:text-[#BE5F47] transition text-sm sm:text-base flex items-center gap-2"
                   >
                     <span className="w-1 h-1 rounded-full bg-[#BE5F47]" />
                     {link.label}
@@ -72,23 +72,23 @@ export default function Footer() {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
           >
-            <h3 className="text-lg font-['Playfair_Display'] text-gray-900 mb-4">
+            <h3 className="text-lg sm:text-xl font-sans text-gray-900 mb-4">
               Contact
             </h3>
             <ul className="space-y-3">
-              <li className="flex items-center gap-3 text-gray-500 text-sm">
+              <li className="flex items-center gap-3 text-gray-500 text-sm sm:text-base">
                 <Mail className="w-4 h-4 text-[#BE5F47]" />
                 sabbirchowdhury40854@gmail.com
               </li>
-              <li className="flex items-center gap-3 text-gray-500 text-sm">
+              <li className="flex items-center gap-3 text-gray-500 text-sm sm:text-base">
                 <Phone className="w-4 h-4 text-[#BE5F47]" />
                 +880 1617 837797
               </li>
-              <li className="flex items-center gap-3 text-gray-500 text-sm">
+              <li className="flex items-center gap-3 text-gray-500 text-sm sm:text-base">
                 <MapPin className="w-4 h-4 text-[#BE5F47]" />
                 Dhaka, Bangladesh
               </li>
-              <li className="flex items-center gap-3 text-gray-500 text-sm">
+              <li className="flex items-center gap-3 text-gray-500 text-sm sm:text-base">
                 <Globe className="w-4 h-4 text-[#BE5F47]" />
                 sabbirchowdhury.com
               </li>
@@ -102,15 +102,15 @@ export default function Footer() {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.3 }}
           >
-            <h3 className="text-lg font-['Playfair_Display'] text-gray-900 mb-4">
+            <h3 className="text-lg sm:text-xl font-sans text-gray-900 mb-4">
               Let&apos;s Connect
             </h3>
-            <p className="text-gray-500 text-sm leading-relaxed mb-4">
+            <p className="text-gray-500 text-sm sm:text-base leading-relaxed mb-4">
               Have a project in mind? Let&apos;s build something great together.
             </p>
             <a
               href="mailto:sabbirchowdhury40854@gmail.com"
-              className="inline-block px-6 py-3 rounded-xl text-white text-sm font-semibold transition hover:opacity-90"
+              className="inline-block px-6 py-3 rounded-xl text-white text-sm sm:text-base font-semibold transition hover:opacity-90"
               style={{
                 background:
                   "linear-gradient(134.19deg, #BE5F47 27.13%, #D29D73 73.56%)",
@@ -126,7 +126,7 @@ export default function Footer() {
           {/* Bottom Row */}
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             {/* Copyright */}
-            <p className="text-gray-400 text-xs">
+            <p className="text-gray-400 text-xs sm:text-sm">
               &copy; {new Date().getFullYear()} Sabbir Chowdhury. All rights
               reserved.
             </p>
@@ -178,7 +178,7 @@ export default function Footer() {
             {/* Back to Top */}
             <button
               onClick={scrollToTop}
-              className="flex items-center gap-2 text-gray-400 hover:text-[#BE5F47] transition text-sm"
+              className="flex items-center gap-2 text-gray-400 hover:text-[#BE5F47] transition text-sm sm:text-base"
             >
               Back to top
               <ArrowUp className="w-4 h-4" />

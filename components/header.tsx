@@ -64,7 +64,7 @@ export default function Header() {
         animate={{ y: 0, x: "-50%", opacity: 1 }}
         transition={{ duration: 0.4, ease: "easeOut" }}
       >
-        <span className="text-sm font-bold text-emerald-600 dark:text-emerald-400 tracking-tight">
+        <span className="text-sm sm:text-base font-bold text-emerald-600 dark:text-emerald-400 tracking-tight">
           Portfolio
         </span>
         <button
