@@ -76,9 +76,9 @@ export const experiencesData = [
     title: "Tech Lead",
     location: "EYWINK — Remote",
     description:
-      "Leading a 3-member development team, managing sprints and reviewing 20+ pull requests weekly. Built an AI-powered posture analysis platform using MediaPipe, automated Binance P2P operations saving 6–7 hours/day, and mentored 3 junior developers reducing feature delivery time by ~25%.",
+      "Led a 3-member development team, managing sprints and reviewing 20+ pull requests weekly. Built an AI-powered posture analysis platform using MediaPipe, automated Binance P2P operations saving 6–7 hours/day, and mentored 3 junior developers, reducing feature delivery time by ~25%.",
     icon: React.createElement(CgWorkAlt),
-    date: "2026 - Present",
+    date: "Jan 2026 - Nov 2026",
   },
   {
     title: "Full-Stack Web Developer",

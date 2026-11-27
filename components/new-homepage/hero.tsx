@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 export default function Hero() {
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-8 pt-28 pb-8 sm:pt-32 sm:pb-16 lg:pt-36 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+    <div className="max-w-7xl mx-auto px-4 sm:px-8 pt-28 pb-8 sm:pt-32 sm:pb-16 lg:pt-36 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-8 items-center">
       {/* Left Content */}
       <motion.div
         initial={{ opacity: 0, x: -50 }}
@@ -17,7 +17,8 @@ export default function Hero() {
           Full-Stack Developer
         </h2>
         <p className="text-white text-base sm:text-lg mb-6 sm:mb-8 leading-relaxed">
-          Currently leading a development team at{" "}
+          Full-Stack Engineer specializing in TypeScript, Next.js, Node.js, and
+          PostgreSQL. Previously led a development team at{" "}
           <a
             href="https://ewynk.com"
             target="_blank"
@@ -26,9 +27,9 @@ export default function Hero() {
           >
             ewynk
           </a>
-          , I build scalable, performant web applications using React, Next.js,
-          and Node.js. I love transforming complex problems into clean,
-          maintainable solutions.
+          , where I delivered AI-powered products, scalable APIs, and
+          high-performance web applications. I focus on building reliable,
+          maintainable solutions that solve real business problems.
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
           <a

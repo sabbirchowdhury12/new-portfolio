@@ -8,13 +8,13 @@ const experiences = [
     icon: Crown,
     title: "Tech Lead",
     company: "EYWINK — REMOTE",
-    period: "2026 - Present",
+    period: "Jan 2026 - Nov 2026",
     color: "#BE5F47",
     achievements: [
-      "Leading a 3-member development team, managing sprints and reviewing 20+ pull requests weekly.",
+      "Led a 3-member development team, managing sprints and reviewing 20+ pull requests weekly.",
       "Built an AI-powered posture analysis platform using MediaPipe.",
       "Automated Binance P2P operations saving 6-7 hours/day.",
-      "Mentored 3 junior developers reducing feature delivery time by ~25%.",
+      "Mentored 3 junior developers, reducing feature delivery time by ~25%.",
     ],
   },
   {

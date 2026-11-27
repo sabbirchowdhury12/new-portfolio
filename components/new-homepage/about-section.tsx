@@ -56,9 +56,9 @@ export default function AboutSection() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans text-gray-900 mb-6 leading-tight">
-              <span className="text-[#BE5F47]">Your Next Tech Leader -</span>
+              <span className="text-[#BE5F47]">Full-Stack Engineer</span>
               <br />
-              Building scalable products with clean design & strong engineering.
+              Building Scalable, High-Impact Products
             </h2>
 
             <div className="space-y-4 text-gray-700 leading-relaxed">
@@ -78,10 +78,10 @@ export default function AboutSection() {
               </p>
 
               <p>
-                Beyond coding, I lead development teams, mentor developers, and
-                turn complex ideas into production-ready products. I enjoy
-                building systems that are not only scalable and fast, but also
-                intuitive and genuinely useful.
+                Beyond coding, I bring team leadership experience, mentor
+                developers, and turn complex ideas into production-ready
+                products. I enjoy building systems that are not only scalable
+                and fast, but also intuitive and genuinely useful.
               </p>
             </div>
           </motion.div>

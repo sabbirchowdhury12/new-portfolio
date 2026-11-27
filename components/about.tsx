@@ -51,7 +51,7 @@ export default function About() {
           </span>{" "}
           from <span className="font-medium">Bangladesh</span> with extensive
           experience building and shipping production-grade web applications. I
-          currently lead a talented development team at{" "}
+          previously led a talented development team at{" "}
           <a
             href="https://ewynk.com"
             target="_blank"
@@ -59,7 +59,7 @@ export default function About() {
           >
             ewynk
           </a>
-          , where I manage sprints, mentor developers, and shape system
+          , where I managed sprints, mentored developers, and shaped system
           architecture.
         </p>
 

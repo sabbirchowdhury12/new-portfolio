@@ -52,7 +52,7 @@ export default function Intro() {
       </motion.div>
 
       {/* --- Right: Text content --- */}
-      <div className="flex flex-col items-center md:items-start max-w-2xl space-y-6">
+      <div className="flex flex-col items-center md:items-start max-w-4xl space-y-6">
         {/* Heading */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
@@ -63,7 +63,7 @@ export default function Intro() {
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-gray-900 dark:text-white">
             SABBIR CHOWDHURY
           </h1>
-          <h2 className="text-base sm:text-lg font-semibold uppercase tracking-[0.25em] text-emerald-500 dark:text-emerald-400">
+          <h2 className="text-base w-full sm:text-lg font-semibold uppercase tracking-[0.25em] text-emerald-500 dark:text-emerald-400">
             Tech Lead & Full‑Stack Developer
           </h2>
         </motion.div>
@@ -79,8 +79,8 @@ export default function Intro() {
           <span className="font-semibold text-emerald-500 dark:text-emerald-400">
             Sabbir Chowdhury
           </span>
-          , a Tech Lead & Full‑Stack Developer from Bangladesh. Currently
-          leading a development team at{" "}
+          , a Tech Lead & Full‑Stack Developer from Bangladesh. I previously led
+          a development team at{" "}
           <a
             href="https://ewynk.com"
             target="_blank"
@@ -88,7 +88,7 @@ export default function Intro() {
           >
             ewynk
           </a>
-          , I build scalable, performant web applications using{" "}
+          . I build scalable, performant web applications using{" "}
           <span className="font-medium">React</span>,{" "}
           <span className="font-medium">Next.js</span>, and{" "}
           <span className="font-medium">Node.js</span>. I love transforming
